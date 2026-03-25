@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+data/
+output/
+Rscripts/parallel*
+library/Frag2BW*
+library/cellranger_arc.sh
+library/setup.R
+Rscripts/3D_Umap.Rmd
+Rscripts/CMZ_subset.R

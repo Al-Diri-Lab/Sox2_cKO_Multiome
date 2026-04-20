@@ -205,7 +205,7 @@ dev.off()
 # Run Harmony Integration and Rerun UMAP
 merged <- RunHarmony(merged,
                      group.by.vars = "sample_id",
-                     # dims.use = 1:30,
+                     dims.use = 1:30,
                      reduction = "pca",
                      assay.use = "SCT",
                      project.dim = FALSE,
@@ -214,10 +214,10 @@ merged <- RunHarmony(merged,
 merged <- RunUMAP(merged,
                   reduction = "harmony_SCT",
                   assay = "SCT",
-                  dims = 1:20,
+                  dims = 1:30,
                   reduction.name = "sct.harmony.umap",
                   reduction.key = "sctHarmonyUMAP_") %>%
-    FindNeighbors(dims = 1:20,
+    FindNeighbors(dims = 1:30,
                   reduction = "harmony_SCT") %>%
     FindClusters(resolution = 0.2)
 DimPlot(merged, group.by = "sample_id", reduction = "sct.harmony.umap")

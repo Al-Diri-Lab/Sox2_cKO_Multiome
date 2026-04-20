@@ -341,51 +341,6 @@
       "Author": "R. Gentleman [aut], V. Carey [aut], M. Morgan [aut], S. Falcon [aut], Haleema Khan [ctb] ('esApply' and 'BiobaseDevelopment' vignette translation from Sweave to Rmarkdown / HTML), Bioconductor Package Maintainer [cre]",
       "Maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>"
     },
-    "BiocFileCache": {
-      "Package": "BiocFileCache",
-      "Version": "2.16.2",
-      "Source": "Bioconductor",
-      "Title": "Manage Files Across Sessions",
-      "Authors@R": "c(person(\"Lori\", \"Shepherd\", email = \"lori.shepherd@roswellpark.org\", role = c(\"aut\", \"cre\")), person(\"Martin\", \"Morgan\", email = \"martin.morgan@roswellpark.org\", role = \"aut\"))",
-      "Description": "This package creates a persistent on-disk cache of files that the user can add, update, and retrieve. It is useful for managing resources (such as custom Txdb objects) that are costly or difficult to create, web resources, and data files used across sessions.",
-      "Depends": [
-        "R (>= 3.4.0)",
-        "dbplyr (>= 1.0.0)"
-      ],
-      "Imports": [
-        "methods",
-        "stats",
-        "utils",
-        "dplyr",
-        "RSQLite",
-        "DBI",
-        "filelock",
-        "curl",
-        "httr"
-      ],
-      "BugReports": "https://github.com/Bioconductor/BiocFileCache/issues",
-      "DevelopmentURL": "https://github.com/Bioconductor/BiocFileCache",
-      "License": "Artistic-2.0",
-      "Encoding": "UTF-8",
-      "RoxygenNote": "7.3.2",
-      "biocViews": "DataImport",
-      "VignetteBuilder": "knitr",
-      "Suggests": [
-        "testthat",
-        "knitr",
-        "BiocStyle",
-        "rmarkdown",
-        "rtracklayer"
-      ],
-      "git_url": "https://git.bioconductor.org/packages/BiocFileCache",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "22fec96",
-      "git_last_commit_date": "2025-08-25",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "no",
-      "Author": "Lori Shepherd [aut, cre], Martin Morgan [aut]",
-      "Maintainer": "Lori Shepherd <lori.shepherd@roswellpark.org>"
-    },
     "BiocGenerics": {
       "Package": "BiocGenerics",
       "Version": "0.56.0",
@@ -780,78 +735,6 @@
       "Repository": "RSPM",
       "Encoding": "UTF-8"
     },
-    "ChIPseeker": {
-      "Package": "ChIPseeker",
-      "Version": "1.44.0",
-      "Source": "Bioconductor",
-      "Type": "Package",
-      "Title": "ChIPseeker for ChIP peak Annotation, Comparison, and Visualization",
-      "Authors@R": "c(  person(given = \"Guangchuang\", family = \"Yu\",       email = \"guangchuangyu@gmail.com\",      role  = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-6485-8781\")), person(given = \"Ming\",        family = \"Li\",       email = \"limiang929@gmail.com\",         role = \"ctb\"), person(given = \"Qianwen\",     family = \"Wang\",     email = \"treywea@gmail.com\",            role = \"ctb\"), person(given = \"Yun\",         family = \"Yan\",      email = \"youryanyun@gmail.com\",         role = \"ctb\"), person(given = \"Hervé\",       family = \"Pagès\",    email = \"hpages.on.github@gmail.com\",   role  = \"ctb\"), person(given = \"Michael\",     family = \"Kluge\",    email = \"michael.kluge@bio.ifi.lmu.de\", role  = \"ctb\"), person(given = \"Thomas\",      family = \"Schwarzl\", email = \"schwarzl@embl.de\",             role  = \"ctb\"), person(given = \"Zhougeng\",    family = \"Xu\",       email = \"xuzhougeng@163.com\",           role  = \"ctb\"), person(given = \"Chun-Hui\",    family = \"Gao\",      email=\"gaospecial@gmail.com\",           role  = \"ctb\", comment=c(ORCID = \"0000-0002-1445-7939\")) )",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
-      "Description": "This package implements functions to retrieve the nearest genes around the peak, annotate genomic region of the peak, statstical methods for estimate the significance of overlap among ChIP peak data sets, and incorporate GEO database for user to compare the own dataset with those deposited in database. The comparison can be used to infer cooperative regulation and thus can be used to generate hypotheses. Several visualization functions are implemented to summarize the coverage of the peak experiment, average profile and heatmap of peaks binding to TSS regions, genomic annotation, distance to TSS, and overlap of peaks or genes.",
-      "Depends": [
-        "R (>= 4.1.0)"
-      ],
-      "Imports": [
-        "AnnotationDbi",
-        "aplot",
-        "BiocGenerics",
-        "boot",
-        "dplyr",
-        "enrichplot",
-        "IRanges",
-        "GenomeInfoDb",
-        "GenomicRanges",
-        "GenomicFeatures",
-        "ggplot2",
-        "gplots",
-        "graphics",
-        "grDevices",
-        "gtools",
-        "magrittr",
-        "methods",
-        "plotrix",
-        "parallel",
-        "RColorBrewer",
-        "rlang",
-        "rtracklayer",
-        "S4Vectors",
-        "scales",
-        "stats",
-        "tibble",
-        "TxDb.Hsapiens.UCSC.hg19.knownGene",
-        "utils",
-        "yulab.utils (>= 0.1.5)"
-      ],
-      "Suggests": [
-        "clusterProfiler",
-        "ggimage",
-        "ggplotify",
-        "ggupset",
-        "ggVennDiagram",
-        "knitr",
-        "org.Hs.eg.db",
-        "prettydoc",
-        "ReactomePA",
-        "rmarkdown",
-        "testthat"
-      ],
-      "URL": "https://yulab-smu.top/contribution-knowledge-mining/",
-      "BugReports": "https://github.com/YuLab-SMU/ChIPseeker/issues",
-      "Encoding": "UTF-8",
-      "VignetteBuilder": "knitr",
-      "ByteCompile": "true",
-      "License": "Artistic-2.0",
-      "biocViews": "Annotation, ChIPSeq, Software, Visualization, MultipleComparison",
-      "RoxygenNote": "7.3.2",
-      "git_url": "https://git.bioconductor.org/packages/ChIPseeker",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "e1805e0",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "no",
-      "Author": "Guangchuang Yu [aut, cre] (ORCID: <https://orcid.org/0000-0002-6485-8781>), Ming Li [ctb], Qianwen Wang [ctb], Yun Yan [ctb], Hervé Pagès [ctb], Michael Kluge [ctb], Thomas Schwarzl [ctb], Zhougeng Xu [ctb], Chun-Hui Gao [ctb] (ORCID: <https://orcid.org/0000-0002-1445-7939>)"
-    },
     "CodeAndRoll2": {
       "Package": "CodeAndRoll2",
       "Version": "2.7.6",
@@ -1007,57 +890,6 @@
       "NeedsCompilation": "yes",
       "Author": "Michael Love [aut, cre], Constantin Ahlmann-Eltze [ctb], Kwame Forbes [ctb], Simon Anders [aut, ctb], Wolfgang Huber [aut, ctb], RADIANT EU FP7 [fnd], NIH NHGRI [fnd], CZI [fnd]"
     },
-    "DOSE": {
-      "Package": "DOSE",
-      "Version": "4.2.0",
-      "Source": "Bioconductor",
-      "Type": "Package",
-      "Title": "Disease Ontology Semantic and Enrichment analysis",
-      "Authors@R": "c( person(given = \"Guangchuang\", family = \"Yu\",        email = \"guangchuangyu@gmail.com\",   role = c(\"aut\", \"cre\")), person(given = \"Li-Gen\",      family = \"Wang\",      email = \"reeganwang020@gmail.com\",   role = \"ctb\"), person(given = \"Vladislav\",   family = \"Petyuk\",    email = \"petyuk@gmail.com\",          role = \"ctb\"), person(given = \"Giovanni\",    family = \"Dall'Olio\", email = \"giovanni.dallolio@upf.edu\", role = \"ctb\"))",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
-      "Description": "This package implements five methods proposed by Resnik, Schlicker, Jiang, Lin and Wang respectively for measuring semantic similarities among DO terms and gene products. Enrichment analyses including hypergeometric model and gene set enrichment analysis are also implemented for discovering disease associations of high-throughput biological data.",
-      "Depends": [
-        "R (>= 3.5.0)"
-      ],
-      "Imports": [
-        "AnnotationDbi",
-        "BiocParallel",
-        "fgsea",
-        "ggplot2",
-        "GOSemSim (>= 2.31.2)",
-        "methods",
-        "qvalue",
-        "reshape2",
-        "stats",
-        "utils",
-        "yulab.utils (>= 0.1.6)"
-      ],
-      "Suggests": [
-        "prettydoc",
-        "clusterProfiler",
-        "gson (>= 0.0.5)",
-        "knitr",
-        "memoise",
-        "org.Hs.eg.db",
-        "rmarkdown",
-        "testthat"
-      ],
-      "VignetteBuilder": "knitr",
-      "ByteCompile": "true",
-      "License": "Artistic-2.0",
-      "Encoding": "UTF-8",
-      "URL": "https://yulab-smu.top/contribution-knowledge-mining/",
-      "BugReports": "https://github.com/GuangchuangYu/DOSE/issues",
-      "biocViews": "Annotation, Visualization, MultipleComparison, GeneSetEnrichment, Pathways, Software",
-      "RoxygenNote": "7.3.2",
-      "git_url": "https://git.bioconductor.org/packages/DOSE",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "eb8781d",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "no",
-      "Author": "Guangchuang Yu [aut, cre], Li-Gen Wang [ctb], Vladislav Petyuk [ctb], Giovanni Dall'Olio [ctb]"
-    },
     "DelayedArray": {
       "Package": "DelayedArray",
       "Version": "0.34.1",
@@ -1184,49 +1016,6 @@
       "Maintainer": "Serguei Sokol <sokol@insa-toulouse.fr>",
       "Repository": "RSPM"
     },
-    "DirichletMultinomial": {
-      "Package": "DirichletMultinomial",
-      "Version": "1.50.0",
-      "Source": "Bioconductor",
-      "Type": "Package",
-      "Title": "Dirichlet-Multinomial Mixture Model Machine Learning for Microbiome Data",
-      "Authors@R": "person( \"Martin\", \"Morgan\", role = c(\"aut\", \"cre\"), email = \"mtmorgan.xyz@gmail.com\", comment = c(ORCID = \"0000-0002-5874-8148\"))",
-      "Description": "Dirichlet-multinomial mixture models can be used to describe variability in microbial metagenomic data. This package is an interface to code originally made available by Holmes, Harris, and Quince, 2012, PLoS ONE 7(2): 1-15, as discussed further in the man page for this package, ?DirichletMultinomial.",
-      "License": "LGPL-3",
-      "Depends": [
-        "S4Vectors",
-        "IRanges"
-      ],
-      "Imports": [
-        "stats4",
-        "methods",
-        "BiocGenerics"
-      ],
-      "Suggests": [
-        "lattice",
-        "parallel",
-        "MASS",
-        "RColorBrewer",
-        "DT",
-        "knitr",
-        "rmarkdown",
-        "BiocStyle"
-      ],
-      "Collate": "AllGenerics.R dmn.R dmngroup.R roc.R util.R",
-      "SystemRequirements": "gsl",
-      "biocViews": "ImmunoOncology, Microbiome, Sequencing, Clustering, Classification, Metagenomics",
-      "VignetteBuilder": "knitr",
-      "URL": "https://mtmorgan.github.io/DirichletMultinomial/",
-      "BugReports": "https://github.com/mtmorgan/DirichletMultinomial/issues",
-      "git_url": "https://git.bioconductor.org/packages/DirichletMultinomial",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "26ec3e4",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "yes",
-      "Author": "Martin Morgan [aut, cre] (ORCID: <https://orcid.org/0000-0002-5874-8148>)",
-      "Maintainer": "Martin Morgan <mtmorgan.xyz@gmail.com>"
-    },
     "EnhancedVolcano": {
       "Package": "EnhancedVolcano",
       "Version": "1.28.2",
@@ -1334,85 +1123,6 @@
       "Maintainer": "Achim Zeileis <Achim.Zeileis@R-project.org>",
       "Repository": "RSPM",
       "Encoding": "UTF-8"
-    },
-    "GO.db": {
-      "Package": "GO.db",
-      "Version": "3.21.0",
-      "Source": "Bioconductor",
-      "Title": "A set of annotation maps describing the entire Gene Ontology",
-      "Description": "A set of annotation maps describing the entire Gene Ontology assembled using data from GO",
-      "Author": "Marc Carlson",
-      "Maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
-      "Depends": [
-        "R (>= 2.7.0)",
-        "methods",
-        "AnnotationDbi (>= 1.69.0)"
-      ],
-      "Suggests": [
-        "DBI"
-      ],
-      "License": "Artistic-2.0",
-      "biocViews": "AnnotationData, FunctionalAnnotation",
-      "NeedsCompilation": "no"
-    },
-    "GOSemSim": {
-      "Package": "GOSemSim",
-      "Version": "2.34.0",
-      "Source": "Bioconductor",
-      "Type": "Package",
-      "Title": "GO-terms Semantic Similarity Measures",
-      "Authors@R": "c( person(given = \"Guangchuang\", family = \"Yu\",             email = \"guangchuangyu@gmail.com\", role  = c(\"aut\", \"cre\")), person(given = \"Alexey\",      family = \"Stukalov\",       email = \"astukalov@gmail.com\",     role  = \"ctb\"), person(given= \"Pingfan\",      family = \"Guo\",            email = \"1178431277@qq.com\",       role  = \"ctb\"), person(given = \"Chuanle\",     family = \"Xiao\",           email = \"xiaochuanle@126.com\",     role  = \"ctb\"), person(given = \"Lluís\",       family = \"Revilla Sancho\", email = \"lluis.revilla@gmail.com\", role  = \"ctb\") )",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
-      "Description": "The semantic comparisons of Gene Ontology (GO) annotations provide quantitative ways to compute similarities between genes and gene groups, and have became important basis for many bioinformatics analysis approaches. GOSemSim is an R package for semantic similarity computation among GO terms, sets of GO terms, gene products and gene clusters. GOSemSim implemented five methods proposed by Resnik, Schlicker, Jiang, Lin and Wang respectively.",
-      "Depends": [
-        "R (>= 4.2.0)"
-      ],
-      "LinkingTo": [
-        "Rcpp"
-      ],
-      "Imports": [
-        "AnnotationDbi",
-        "DBI",
-        "digest",
-        "GO.db",
-        "methods",
-        "rlang",
-        "R.utils",
-        "stats",
-        "utils",
-        "yulab.utils (>= 0.1.6)"
-      ],
-      "Suggests": [
-        "AnnotationHub",
-        "BiocManager",
-        "clusterProfiler",
-        "DOSE",
-        "knitr",
-        "org.Hs.eg.db",
-        "prettydoc",
-        "rappdirs",
-        "readr",
-        "rmarkdown",
-        "testthat",
-        "tidyr",
-        "tidyselect",
-        "ROCR"
-      ],
-      "VignetteBuilder": "knitr",
-      "ByteCompile": "true",
-      "License": "Artistic-2.0",
-      "Encoding": "UTF-8",
-      "URL": "https://yulab-smu.top/biomedical-knowledge-mining-book/",
-      "BugReports": "https://github.com/YuLab-SMU/GOSemSim/issues",
-      "biocViews": "Annotation, GO, Clustering, Pathways, Network, Software",
-      "RoxygenNote": "7.3.2",
-      "git_url": "https://git.bioconductor.org/packages/GOSemSim",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "21ee191",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "yes",
-      "Author": "Guangchuang Yu [aut, cre], Alexey Stukalov [ctb], Pingfan Guo [ctb], Chuanle Xiao [ctb], Lluís Revilla Sancho [ctb]"
     },
     "GenomeInfoDb": {
       "Package": "GenomeInfoDb",
@@ -1838,41 +1548,6 @@
       "NeedsCompilation": "yes",
       "Author": "Hervé Pagès [aut, cre], Patrick Aboyoun [aut], Michael Lawrence [aut]",
       "Maintainer": "Hervé Pagès <hpages.on.github@gmail.com>"
-    },
-    "JASPAR2024": {
-      "Package": "JASPAR2024",
-      "Version": "0.99.7",
-      "Source": "Bioconductor",
-      "Type": "Package",
-      "Title": "Data package for JASPAR database (version 2024)",
-      "Authors@R": "person(given = \"Damir\", family = \"Baranasic\",  role = c(\"aut\", \"cre\"), email = \"damir.baranasic@lms.mrc.ac.uk\",  comment = c(ORCID = \"0000-0001-5948-0932\"))",
-      "Description": "JASPAR (https://jaspar.elixir.no/) is a widely-used open-access  database presenting manually curated high-quality and  non-redundant DNA-binding profiles for transcription factors (TFs)  across taxa. In this 10th release and 20th-anniversary update,  the CORE collection has expanded with 329 new profiles. We updated three existing profiles and provided orthogonal support for  72 profiles from the previous release UNVALIDATED collection.  Altogether, the JASPAR 2024 update provides a 20 percent increase  in CORE profiles from the previous release. A trimming algorithm  enhanced profiles by removing low information content flanking  base pairs, which were likely uninformative (within the capacity  of the PFM models) for TFBS predictions and modelling TF-DNA  interactions. This release includes enhanced metadata, featuring a refined classification for plant TFs structural DNA-binding  domains. The new JASPAR collections prompt updates to the genomic  tracks of predicted TF-binding sites in 8 organisms, with human and mouse tracks available as native tracks in the UCSC Genome  browser. All data are available through the JASPAR web interface  and programmatically through its API and the updated Bioconductor and pyJASPAR packages. Finally, a new TFBS extraction tool  enables users to retrieve predicted JASPAR TFBSs intersecting  their genomic regions of interest.",
-      "Depends": [
-        "R (>= 4.3.0)",
-        "methods",
-        "BiocFileCache",
-        "utils"
-      ],
-      "License": "GPL-2",
-      "URL": "https://jaspar.elixir.no/",
-      "NeedsCompilation": "no",
-      "biocViews": "AnnotationData, FunctionalAnnotation, AnnotationHub",
-      "RoxygenNote": "7.2.3",
-      "Suggests": [
-        "knitr",
-        "rmarkdown",
-        "BiocStyle",
-        "RSQLite"
-      ],
-      "VignetteBuilder": "knitr",
-      "BugReports": "https://github.com/da-bar/JASPAR2024",
-      "git_url": "https://git.bioconductor.org/packages/JASPAR2024",
-      "git_branch": "devel",
-      "git_last_commit": "3a1e18a",
-      "git_last_commit_date": "2024-10-31",
-      "Repository": "Bioconductor 3.21",
-      "Author": "Damir Baranasic [aut, cre] (ORCID: <https://orcid.org/0000-0001-5948-0932>)",
-      "Maintainer": "Damir Baranasic <damir.baranasic@lms.mrc.ac.uk>"
     },
     "KEGGREST": {
       "Package": "KEGGREST",
@@ -3430,6 +3105,99 @@
       "NeedsCompilation": "no",
       "Maintainer": "Abel Vertesy <av@imba.oeaw.ac.at>"
     },
+    "SeuratExtend": {
+      "Package": "SeuratExtend",
+      "Version": "1.2.8",
+      "Source": "GitHub",
+      "Type": "Package",
+      "Title": "SeuratExtend",
+      "Author": "Yichao Hua",
+      "Maintainer": "Yichao Hua <yichao.hua@uk-essen.de>",
+      "Description": "SeuratExtend is an R package designed to improve and simplify the analysis of scRNA-seq data using the Seurat object. It provides an array of enhanced visualization tools, an integrated functional and pathway analysis pipeline, seamless integration with popular Python tools, and a suite of utility functions to aid in data manipulation and presentation.",
+      "License": "GPL (>= 3)",
+      "Encoding": "UTF-8",
+      "LazyData": "true",
+      "RoxygenNote": "7.3.3",
+      "VignetteBuilder": "knitr",
+      "Imports": [
+        "Seurat",
+        "dplyr",
+        "remotes",
+        "rlist",
+        "mosaic",
+        "ggplot2",
+        "reshape2",
+        "purrr",
+        "magrittr",
+        "tidyr",
+        "scales",
+        "ggpubr",
+        "BiocManager",
+        "reticulate",
+        "glue",
+        "hdf5r"
+      ],
+      "Suggests": [
+        "rgl",
+        "GSVA",
+        "GSVAdata",
+        "slingshot",
+        "AUCell",
+        "biomaRt",
+        "ontologyIndex",
+        "viridis",
+        "doMC",
+        "doRNG",
+        "doParallel",
+        "foreach",
+        "mgsa",
+        "GSEABase",
+        "egg",
+        "loomR",
+        "mgsa",
+        "knitr",
+        "rmarkdown",
+        "RColorBrewer"
+      ],
+      "Depends": [
+        "R (>= 3.6)",
+        "SeuratExtendData",
+        "SeuratObject"
+      ],
+      "Remotes": "huayc09/SeuratExtendData",
+      "Collate": "'AUCell_basic.R' 'Anndata.R' 'generics.R' 'CalcStats.R' 'Cellrank.R' 'ClusterDistrBar.R' 'Colors.R' 'DimPlot.R' 'DotPlot.R' 'FeaturePlot.R' 'Functions.R' 'GeneSetAnalysis.R' 'GeneSetAnalysisGO.R' 'GeneSetAnalysisReactome.R' 'GenesymbolConversion.R' 'Heatmap.R' 'Internal.R' 'Loom.R' 'Palantir.R' 'Pseudotime.R' 'Python.R' 'RunBasicSeurat.R' 'RunSlingshot.R' 'Scenic.R' 'SearchDatabase.R' 'Vlnplots.R' 'VolcanoPlot.R' 'WaterfallPlot.R' 'import.R' 'runGSVA.R' 'scVelo.R'",
+      "RemoteType": "github",
+      "RemoteHost": "api.github.com",
+      "RemoteRepo": "SeuratExtend",
+      "RemoteUsername": "huayc09",
+      "RemoteRef": "HEAD",
+      "RemoteSha": "09be7e9da802f009db8b1a871e37c3bc25f6a8d9",
+      "NeedsCompilation": "no"
+    },
+    "SeuratExtendData": {
+      "Package": "SeuratExtendData",
+      "Version": "0.3.0",
+      "Source": "GitHub",
+      "Type": "Package",
+      "Title": "Data attached to SeuratExtend package",
+      "Author": "Yichao Hua",
+      "Maintainer": "Yichao Hua <huayc09@hotmail.com>",
+      "Description": "Datasets for \"SeuratExtend\" Package",
+      "License": "GPL (>= 3)",
+      "Encoding": "UTF-8",
+      "LazyData": "true",
+      "RoxygenNote": "7.3.2",
+      "Depends": [
+        "R (>= 2.10)"
+      ],
+      "RemoteType": "github",
+      "RemoteHost": "api.github.com",
+      "RemoteRepo": "SeuratExtendData",
+      "RemoteUsername": "huayc09",
+      "RemoteRef": "HEAD",
+      "RemoteSha": "6859c9a1986ab568add7139d03797d2f69cbffc7",
+      "NeedsCompilation": "no"
+    },
     "SeuratObject": {
       "Package": "SeuratObject",
       "Version": "5.3.0",
@@ -3880,147 +3648,49 @@
       "Author": "Martin Morgan [aut], Valerie Obenchain [aut], Jim Hester [aut], Hervé Pagès [aut, cre]",
       "Maintainer": "Hervé Pagès <hpages.on.github@gmail.com>"
     },
-    "TFBSTools": {
-      "Package": "TFBSTools",
-      "Version": "1.46.0",
+    "TrajectoryUtils": {
+      "Package": "TrajectoryUtils",
+      "Version": "1.16.1",
       "Source": "Bioconductor",
-      "Date": "2025-03-12",
-      "Title": "Software Package for Transcription Factor Binding Site (TFBS) Analysis",
-      "Description": "TFBSTools is a package for the analysis and manipulation of  transcription factor binding sites. It includes matrices conversion between Position Frequency Matirx (PFM),  Position Weight Matirx (PWM) and Information Content Matrix (ICM). It can also scan putative TFBS from sequence/alignment,  query JASPAR database and provides a wrapper of  de novo motif discovery software.",
-      "Authors@R": "person(\"Ge\", \"Tan\", email=\"ge_tan@live.com\", role = c(\"aut\", \"cre\"))",
-      "VignetteBuilder": "knitr",
-      "Imports": [
-        "Biobase(>= 2.28)",
-        "Biostrings(>= 2.36.4)",
-        "pwalign",
-        "BiocGenerics(>= 0.14.0)",
-        "BiocParallel(>= 1.2.21)",
-        "BSgenome(>= 1.36.3)",
-        "caTools(>= 1.17.1)",
-        "DirichletMultinomial(>= 1.10.0)",
-        "GenomeInfoDb(>= 1.6.1)",
-        "GenomicRanges(>= 1.20.6)",
-        "gtools(>= 3.5.0)",
-        "grid",
-        "IRanges(>= 2.2.7)",
-        "methods",
-        "DBI (>= 0.6)",
-        "RSQLite(>= 1.0.0)",
-        "rtracklayer(>= 1.28.10)",
-        "seqLogo(>= 1.34.0)",
-        "S4Vectors(>= 0.9.25)",
-        "TFMPvalue(>= 0.0.5)",
-        "XML(>= 3.98-1.3)",
-        "XVector(>= 0.8.0)",
-        "parallel"
-      ],
+      "Date": "2024-02-03",
+      "Title": "Single-Cell Trajectory Analysis Utilities",
+      "Description": "Implements low-level utilities for single-cell trajectory analysis, primarily intended for re-use inside higher-level packages. Include a function to create a cluster-level minimum spanning tree and data structures to hold pseudotime inference results.",
+      "Authors@R": "c( person(\"Aaron\", \"Lun\", role=c(\"aut\", \"cre\"), email=\"infinite.monkeys.with.keyboards@gmail.com\"), person(\"Kelly\", \"Street\", role=\"aut\") )",
+      "License": "GPL-3",
+      "biocViews": "GeneExpression, SingleCell",
       "Depends": [
-        "R (>= 3.2.2)"
+        "SingleCellExperiment"
+      ],
+      "Imports": [
+        "methods",
+        "stats",
+        "Matrix",
+        "igraph",
+        "S4Vectors",
+        "SummarizedExperiment"
       ],
       "Suggests": [
-        "BiocStyle(>= 1.7.7)",
-        "JASPAR2014(>= 1.4.0)",
-        "knitr(>= 1.11)",
+        "BiocNeighbors",
+        "DelayedArray",
+        "DelayedMatrixStats",
+        "BiocParallel",
         "testthat",
-        "JASPAR2016(>= 1.0.0)",
-        "JASPAR2018(>= 1.0.0)",
+        "knitr",
+        "BiocStyle",
         "rmarkdown"
       ],
-      "License": "GPL-2",
-      "URL": "https://github.com/ge11232002/TFBSTools",
-      "BugReports": "https://github.com/ge11232002/TFBSTools/issues",
-      "Type": "Package",
-      "biocViews": "MotifAnnotation, GeneRegulation, MotifDiscovery, Transcription, Alignment",
-      "NeedsCompilation": "yes",
-      "LazyData": "yes",
-      "Collate": "AllGenerics.r AllClasses.r show-methods.r util-methods.r XMatrix-methods.r XMatrixList-methods.r SiteSet-methods.r coercion-methods.r DB-methods.r JASPAR.R PairwiseAlignment-methods.r ICM-methods.r PWM-methods.r Motif-methods.r PFM-methods.r Wrappers-methods.r DirichletMixture.r TFFM.R TFFMseqLogo.R IO.R Enrichment.R",
-      "git_url": "https://git.bioconductor.org/packages/TFBSTools",
+      "VignetteBuilder": "knitr",
+      "RoxygenNote": "7.1.1",
+      "BugReports": "https://github.com/LTLA/TrajectoryUtils/issues",
+      "URL": "https://bioconductor.org/packages/TrajectoryUtils",
+      "git_url": "https://git.bioconductor.org/packages/TrajectoryUtils",
       "git_branch": "RELEASE_3_21",
-      "git_last_commit": "0b138b3",
-      "git_last_commit_date": "2025-04-15",
+      "git_last_commit": "a488c62",
+      "git_last_commit_date": "2025-05-08",
       "Repository": "Bioconductor 3.21",
-      "Author": "Ge Tan [aut, cre]",
-      "Maintainer": "Ge Tan <ge_tan@live.com>"
-    },
-    "TFMPvalue": {
-      "Package": "TFMPvalue",
-      "Version": "1.0.0",
-      "Source": "Repository",
-      "Date": "2026-01-18",
-      "Title": "Efficient and Accurate P-Value Computation for Position Weight Matrices",
-      "Description": "In putative Transcription Factor Binding Sites (TFBSs)  identification from sequence/alignments, we are interested in the significance of certain match score. TFMPvalue provides the accurate calculation of P-value with  score threshold for Position Weight Matrices,  or the score with given P-value.  It is an interface to code originally made available by  Helene Touzet and Jean-Stephane Varre, 2007,  Algorithms Mol Biol:2, 15. <doi:10.1186/1748-7188-2-15>.",
-      "Authors@R": "person(given = \"Ge\", family = \"Tan\", role = c(\"aut\", \"cre\"), email = \"ge_tan@live.com\")",
-      "Copyright": "2007 LIFL-USTL-INRIA",
-      "Imports": [
-        "Rcpp(>= 0.11.1)"
-      ],
-      "Depends": [
-        "R (>= 4.5.0)"
-      ],
-      "Suggests": [
-        "testthat"
-      ],
-      "LinkingTo": [
-        "Rcpp"
-      ],
-      "License": "GPL-2",
-      "URL": "https://github.com/ge11232002/TFMPvalue",
-      "BugReports": "https://github.com/ge11232002/TFMPvalue/issues",
-      "Type": "Package",
-      "NeedsCompilation": "yes",
-      "Collate": "TFMPvalue-sc2pv.R TFMPvalue-pv2sc.R TFMPvalue-lazyScore.R util.R",
-      "Author": "Ge Tan [aut, cre]",
-      "Maintainer": "Ge Tan <ge_tan@live.com>",
-      "Repository": "RSPM",
-      "Encoding": "UTF-8"
-    },
-    "TxDb.Hsapiens.UCSC.hg19.knownGene": {
-      "Package": "TxDb.Hsapiens.UCSC.hg19.knownGene",
-      "Version": "3.2.2",
-      "Source": "Bioconductor",
-      "Title": "Annotation package for TxDb object(s)",
-      "Description": "Exposes an annotation databases generated from UCSC by exposing these as TxDb objects",
-      "Author": "Marc Carlson, Bioconductor Package Maintainer <maintainer@bioconductor.org> [cre]",
-      "Maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
-      "Depends": [
-        "GenomicFeatures (>= 1.21.30)"
-      ],
-      "Imports": [
-        "AnnotationDbi"
-      ],
-      "License": "Artistic-2.0",
-      "organism": "Homo sapiens",
-      "species": "Homo sapiens",
-      "provider": "UCSC",
-      "provider_version": "hg19 genome based on the knownGene table",
-      "release_date": "2015-10-07 18:11:28 +0000 (Wed, 07 Oct 2015)",
-      "resource_url": "http://genome.ucsc.edu/",
-      "biocViews": "AnnotationData, Genetics, TxDb, Homo_sapiens",
-      "NeedsCompilation": "no"
-    },
-    "TxDb.Mmusculus.UCSC.mm10.knownGene": {
-      "Package": "TxDb.Mmusculus.UCSC.mm10.knownGene",
-      "Version": "3.10.0",
-      "Source": "Bioconductor",
-      "Title": "Annotation package for TxDb object(s)",
-      "Description": "Exposes an annotation databases generated from UCSC by exposing these as TxDb objects",
-      "Author": "Bioconductor Core Team, Bioconductor Package Maintainer <maintainer@bioconductor.org> [cre]",
-      "Maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
-      "Depends": [
-        "GenomicFeatures (>= 1.37.4)"
-      ],
-      "Imports": [
-        "AnnotationDbi"
-      ],
-      "License": "Artistic-2.0",
-      "organism": "Mus musculus",
-      "species": "Mus musculus",
-      "provider": "UCSC",
-      "provider_version": "mm10 genome based on the knownGene table",
-      "release_date": "2019-10-21 20:52:26 +0000 (Mon, 21 Oct 2019)",
-      "resource_url": "http://genome.ucsc.edu/",
-      "biocViews": "AnnotationData, Genetics, TxDb, Mus_musculus",
-      "NeedsCompilation": "no"
+      "NeedsCompilation": "no",
+      "Author": "Aaron Lun [aut, cre], Kelly Street [aut]",
+      "Maintainer": "Aaron Lun <infinite.monkeys.with.keyboards@gmail.com>"
     },
     "UCSC.utils": {
       "Package": "UCSC.utils",
@@ -4206,48 +3876,6 @@
       "Maintainer": "Adrian Dusa <dusa.adrian@unibuc.ro>",
       "Repository": "RSPM",
       "Encoding": "UTF-8"
-    },
-    "ape": {
-      "Package": "ape",
-      "Version": "5.8-1",
-      "Source": "Repository",
-      "Date": "2024-12-10",
-      "Title": "Analyses of Phylogenetics and Evolution",
-      "Authors@R": "c(person(\"Emmanuel\", \"Paradis\", role = c(\"aut\", \"cre\", \"cph\"), email = \"Emmanuel.Paradis@ird.fr\", comment = c(ORCID = \"0000-0003-3092-2199\")), person(\"Simon\", \"Blomberg\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0003-1062-0839\")), person(\"Ben\", \"Bolker\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-2127-0443\")), person(\"Joseph\", \"Brown\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-3835-8062\")), person(\"Santiago\", \"Claramunt\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-8926-5974\")), person(\"Julien\", \"Claude\", role = c(\"aut\", \"cph\"), , comment = c(ORCID = \"0000-0002-9267-1228\")), person(\"Hoa Sien\", \"Cuong\", role = c(\"aut\", \"cph\")), person(\"Richard\", \"Desper\", role = c(\"aut\", \"cph\")), person(\"Gilles\", \"Didier\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0003-0596-9112\")), person(\"Benoit\", \"Durand\", role = c(\"aut\", \"cph\")), person(\"Julien\", \"Dutheil\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0001-7753-4121\")), person(\"RJ\", \"Ewing\", role = c(\"aut\", \"cph\")), person(\"Olivier\", \"Gascuel\", role = c(\"aut\", \"cph\")), person(\"Thomas\", \"Guillerme\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0003-4325-1275\")), person(\"Christoph\", \"Heibl\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-7655-3299\")), person(\"Anthony\", \"Ives\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0001-9375-9523\")), person(\"Bradley\", \"Jones\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0003-4498-1069\")), person(\"Franz\", \"Krah\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0001-7866-7508\")), person(\"Daniel\", \"Lawson\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-5311-6213\")), person(\"Vincent\", \"Lefort\", role = c(\"aut\", \"cph\")), person(\"Pierre\", \"Legendre\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-3838-3305\")), person(\"Jim\", \"Lemon\", role = c(\"aut\", \"cph\")), person(\"Guillaume\", \"Louvel\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-7745-0785\")), person(\"Federico\", \"Marotta\", role = c(\"aut\", \"cph\")), person(\"Eric\", \"Marcon\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-5249-321X\")), person(\"Rosemary\", \"McCloskey\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0002-9772-8553\")), person(\"Johan\", \"Nylander\", role = c(\"aut\", \"cph\")), person(\"Rainer\", \"Opgen-Rhein\", role = c(\"aut\", \"cph\")), person(\"Andrei-Alin\", \"Popescu\", role = c(\"aut\", \"cph\")), person(\"Manuela\", \"Royer-Carenzi\", role = c(\"aut\", \"cph\")), person(\"Klaus\", \"Schliep\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0003-2941-0161\")), person(\"Korbinian\", \"Strimmer\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0001-7917-2056\")), person(\"Damien\", \"de Vienne\", role = c(\"aut\", \"cph\"), comment = c(ORCID = \"0000-0001-9532-5251\")))",
-      "Depends": [
-        "R (>= 3.2.0)"
-      ],
-      "Suggests": [
-        "gee",
-        "expm",
-        "igraph",
-        "phangorn",
-        "xml2"
-      ],
-      "Imports": [
-        "nlme",
-        "lattice",
-        "graphics",
-        "methods",
-        "stats",
-        "utils",
-        "parallel",
-        "Rcpp (>= 0.12.0)",
-        "digest"
-      ],
-      "LinkingTo": [
-        "Rcpp"
-      ],
-      "ZipData": "no",
-      "Description": "Functions for reading, writing, plotting, and manipulating phylogenetic trees, analyses of comparative data in a phylogenetic framework, ancestral character analyses, analyses of diversification and macroevolution, computing distances from DNA sequences, reading and writing nucleotide sequences as well as importing from BioConductor, and several tools such as Mantel's test, generalized skyline plots, graphical exploration of phylogenetic data (alex, trex, kronoviz), estimation of absolute evolutionary rates and clock-like trees using mean path lengths and penalized likelihood, dating trees with non-contemporaneous sequences, translating DNA into AA sequences, and assessing sequence alignments. Phylogeny estimation can be done with the NJ, BIONJ, ME, MVR, SDM, and triangle methods, and several methods handling incomplete distance matrices (NJ*, BIONJ*, MVR*, and the corresponding triangle method). Some functions call external applications (PhyML, Clustal, T-Coffee, Muscle) whose results are returned into R.",
-      "License": "GPL-2 | GPL-3",
-      "URL": "https://github.com/emmanuelparadis/ape",
-      "BugReports": "https://github.com/emmanuelparadis/ape/issues",
-      "Encoding": "UTF-8",
-      "NeedsCompilation": "yes",
-      "Author": "Emmanuel Paradis [aut, cre, cph] (<https://orcid.org/0000-0003-3092-2199>), Simon Blomberg [aut, cph] (<https://orcid.org/0000-0003-1062-0839>), Ben Bolker [aut, cph] (<https://orcid.org/0000-0002-2127-0443>), Joseph Brown [aut, cph] (<https://orcid.org/0000-0002-3835-8062>), Santiago Claramunt [aut, cph] (<https://orcid.org/0000-0002-8926-5974>), Julien Claude [aut, cph] (<https://orcid.org/0000-0002-9267-1228>), Hoa Sien Cuong [aut, cph], Richard Desper [aut, cph], Gilles Didier [aut, cph] (<https://orcid.org/0000-0003-0596-9112>), Benoit Durand [aut, cph], Julien Dutheil [aut, cph] (<https://orcid.org/0000-0001-7753-4121>), RJ Ewing [aut, cph], Olivier Gascuel [aut, cph], Thomas Guillerme [aut, cph] (<https://orcid.org/0000-0003-4325-1275>), Christoph Heibl [aut, cph] (<https://orcid.org/0000-0002-7655-3299>), Anthony Ives [aut, cph] (<https://orcid.org/0000-0001-9375-9523>), Bradley Jones [aut, cph] (<https://orcid.org/0000-0003-4498-1069>), Franz Krah [aut, cph] (<https://orcid.org/0000-0001-7866-7508>), Daniel Lawson [aut, cph] (<https://orcid.org/0000-0002-5311-6213>), Vincent Lefort [aut, cph], Pierre Legendre [aut, cph] (<https://orcid.org/0000-0002-3838-3305>), Jim Lemon [aut, cph], Guillaume Louvel [aut, cph] (<https://orcid.org/0000-0002-7745-0785>), Federico Marotta [aut, cph], Eric Marcon [aut, cph] (<https://orcid.org/0000-0002-5249-321X>), Rosemary McCloskey [aut, cph] (<https://orcid.org/0000-0002-9772-8553>), Johan Nylander [aut, cph], Rainer Opgen-Rhein [aut, cph], Andrei-Alin Popescu [aut, cph], Manuela Royer-Carenzi [aut, cph], Klaus Schliep [aut, cph] (<https://orcid.org/0000-0003-2941-0161>), Korbinian Strimmer [aut, cph] (<https://orcid.org/0000-0001-7917-2056>), Damien de Vienne [aut, cph] (<https://orcid.org/0000-0001-9532-5251>)",
-      "Maintainer": "Emmanuel Paradis <Emmanuel.Paradis@ird.fr>",
-      "Repository": "CRAN"
     },
     "aplot": {
       "Package": "aplot",
@@ -6487,82 +6115,6 @@
       "Maintainer": "Hadley Wickham <hadley@rstudio.com>",
       "Repository": "CRAN"
     },
-    "enrichplot": {
-      "Package": "enrichplot",
-      "Version": "1.28.2",
-      "Source": "Bioconductor",
-      "Title": "Visualization of Functional Enrichment Result",
-      "Authors@R": "c( person(given = \"Guangchuang\", family = \"Yu\", email = \"guangchuangyu@gmail.com\",   role  = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-6485-8781\")), person(given = \"Chun-Hui\", family = \"Gao\", email = \"gaospecial@gmail.com\", role = \"ctb\", comment = c(ORCID = \"0000-0002-1445-7939\")))",
-      "Description": "The 'enrichplot' package implements several visualization methods for interpreting functional enrichment results obtained from ORA or GSEA analysis.  It is mainly designed to work with the 'clusterProfiler' package suite. All the visualization methods are developed based on 'ggplot2' graphics.",
-      "Depends": [
-        "R (>= 4.1.0)"
-      ],
-      "Imports": [
-        "aplot (>= 0.2.1)",
-        "DOSE (>= 3.31.2)",
-        "ggfun (>= 0.1.7)",
-        "ggnewscale",
-        "ggplot2",
-        "ggrepel (>= 0.9.0)",
-        "ggtangle (>= 0.0.5)",
-        "graphics",
-        "grid",
-        "igraph",
-        "methods",
-        "plyr",
-        "purrr",
-        "RColorBrewer",
-        "reshape2",
-        "rlang",
-        "stats",
-        "utils",
-        "scatterpie",
-        "GOSemSim (>= 2.31.2)",
-        "magrittr",
-        "ggtree",
-        "yulab.utils (>= 0.1.6)"
-      ],
-      "Suggests": [
-        "clusterProfiler",
-        "dplyr",
-        "europepmc",
-        "ggarchery",
-        "ggupset",
-        "glue",
-        "knitr",
-        "rmarkdown",
-        "org.Hs.eg.db",
-        "prettydoc",
-        "tibble",
-        "tidyr",
-        "ggforce",
-        "ggHoriPlot",
-        "AnnotationDbi",
-        "ggplotify",
-        "ggridges",
-        "grDevices",
-        "gridExtra",
-        "ggstar",
-        "scales",
-        "ggtreeExtra",
-        "tidydr"
-      ],
-      "VignetteBuilder": "knitr",
-      "License": "Artistic-2.0",
-      "URL": "https://yulab-smu.top/contribution-knowledge-mining/",
-      "BugReports": "https://github.com/GuangchuangYu/enrichplot/issues",
-      "biocViews": "Annotation, GeneSetEnrichment, GO, KEGG, Pathways, Software, Visualization",
-      "Encoding": "UTF-8",
-      "RoxygenNote": "7.3.2",
-      "git_url": "https://git.bioconductor.org/packages/enrichplot",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "8109fe0",
-      "git_last_commit_date": "2025-04-28",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "no",
-      "Author": "Guangchuang Yu [aut, cre] (ORCID: <https://orcid.org/0000-0002-6485-8781>), Chun-Hui Gao [ctb] (ORCID: <https://orcid.org/0000-0002-1445-7939>)",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>"
-    },
     "ensembldb": {
       "Package": "ensembldb",
       "Version": "2.32.0",
@@ -6788,91 +6340,6 @@
       "Repository": "RSPM",
       "Encoding": "UTF-8"
     },
-    "fgsea": {
-      "Package": "fgsea",
-      "Version": "1.34.0",
-      "Source": "Bioconductor",
-      "Title": "Fast Gene Set Enrichment Analysis",
-      "Authors@R": "c(person(\"Gennady\", \"Korotkevich\", role = \"aut\"), person(\"Vladimir\", \"Sukhov\", role = \"aut\"), person(\"Nikolay\", \"Budin\", role = \"ctb\"), person(\"Nikita\", \"Gusak\", role = \"ctb\"), person(\"Zieman\", \"Mark\", role = \"ctb\"), person(\"Alexey\", \"Sergushichev\", email = \"alsergbox@gmail.com\", role = c(\"aut\", \"cre\")))",
-      "Description": "The package implements an algorithm for fast gene set enrichment analysis. Using the fast algorithm allows to make more permutations and get more fine grained p-values, which allows to use accurate stantard approaches to multiple hypothesis correction.",
-      "biocViews": "GeneExpression, DifferentialExpression, GeneSetEnrichment, Pathways",
-      "Depends": [
-        "R (>= 4.1)"
-      ],
-      "Imports": [
-        "Rcpp",
-        "data.table",
-        "BiocParallel",
-        "stats",
-        "ggplot2 (>= 2.2.0)",
-        "cowplot",
-        "grid",
-        "fastmatch",
-        "Matrix",
-        "scales",
-        "utils"
-      ],
-      "Suggests": [
-        "testthat",
-        "knitr",
-        "rmarkdown",
-        "reactome.db",
-        "AnnotationDbi",
-        "parallel",
-        "org.Mm.eg.db",
-        "limma",
-        "GEOquery",
-        "msigdbr",
-        "aggregation",
-        "Seurat"
-      ],
-      "License": "MIT + file LICENCE",
-      "LazyData": "true",
-      "LinkingTo": [
-        "Rcpp",
-        "BH"
-      ],
-      "RoxygenNote": "7.3.2",
-      "Encoding": "UTF-8",
-      "VignetteBuilder": "knitr",
-      "URL": "https://github.com/ctlab/fgsea/",
-      "BugReports": "https://github.com/ctlab/fgsea/issues",
-      "git_url": "https://git.bioconductor.org/packages/fgsea",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "e0a2456",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "yes",
-      "Author": "Gennady Korotkevich [aut], Vladimir Sukhov [aut], Nikolay Budin [ctb], Nikita Gusak [ctb], Zieman Mark [ctb], Alexey Sergushichev [aut, cre]",
-      "Maintainer": "Alexey Sergushichev <alsergbox@gmail.com>"
-    },
-    "filelock": {
-      "Package": "filelock",
-      "Version": "1.0.3",
-      "Source": "Repository",
-      "Title": "Portable File Locking",
-      "Authors@R": "c( person(\"Gábor\", \"Csárdi\", , \"csardi.gabor@gmail.com\", role = c(\"aut\", \"cre\")), person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\")) )",
-      "Description": "Place an exclusive or shared lock on a file. It uses 'LockFile' on Windows and 'fcntl' locks on Unix-like systems.",
-      "License": "MIT + file LICENSE",
-      "URL": "https://r-lib.github.io/filelock/, https://github.com/r-lib/filelock",
-      "BugReports": "https://github.com/r-lib/filelock/issues",
-      "Depends": [
-        "R (>= 3.4)"
-      ],
-      "Suggests": [
-        "callr (>= 2.0.0)",
-        "covr",
-        "testthat (>= 3.0.0)"
-      ],
-      "Config/Needs/website": "tidyverse/tidytemplate",
-      "Config/testthat/edition": "3",
-      "Encoding": "UTF-8",
-      "RoxygenNote": "7.2.3",
-      "NeedsCompilation": "yes",
-      "Author": "Gábor Csárdi [aut, cre], Posit Software, PBC [cph, fnd]",
-      "Maintainer": "Gábor Csárdi <csardi.gabor@gmail.com>",
-      "Repository": "RSPM"
-    },
     "fitdistrplus": {
       "Package": "fitdistrplus",
       "Version": "1.2-6",
@@ -6915,6 +6382,46 @@
       "Maintainer": "Aurélie Siberchicot <aurelie.siberchicot@univ-lyon1.fr>",
       "Repository": "RSPM"
     },
+    "fontBitstreamVera": {
+      "Package": "fontBitstreamVera",
+      "Version": "0.1.1",
+      "Source": "Repository",
+      "Title": "Fonts with 'Bitstream Vera Fonts' License",
+      "Authors@R": "c( person(\"Lionel\", \"Henry\", , \"lionel.hry@gmail.com\", c(\"cre\", \"aut\")), person(\"Bitstream\", role = \"cph\"))",
+      "Description": "Provides fonts licensed under the 'Bitstream Vera Fonts' license for the 'fontquiver' package.",
+      "Depends": [
+        "R (>= 3.0.0)"
+      ],
+      "License": "file LICENCE",
+      "Encoding": "UTF-8",
+      "LazyData": "true",
+      "RoxygenNote": "5.0.1",
+      "NeedsCompilation": "no",
+      "Author": "Lionel Henry [cre, aut], Bitstream [cph]",
+      "Maintainer": "Lionel Henry <lionel.hry@gmail.com>",
+      "License_is_FOSS": "yes",
+      "Repository": "CRAN"
+    },
+    "fontLiberation": {
+      "Package": "fontLiberation",
+      "Version": "0.1.0",
+      "Source": "Repository",
+      "Title": "Liberation Fonts",
+      "Authors@R": "c( person(\"Lionel\", \"Henry\", , \"lionel@rstudio.com\", \"cre\"), person(\"Pravin Satpute\", role = \"aut\"), person(\"Steve Matteson\", role = \"aut\"), person(\"Red Hat, Inc\", role = \"cph\"), person(\"Google Corporation\", role = \"cph\"))",
+      "Description": "A placeholder for the Liberation fontset intended for the `fontquiver` package. This fontset covers the 12 combinations of families (sans, serif, mono) and faces (plain, bold, italic, bold italic) supported in R graphics devices.",
+      "Depends": [
+        "R (>= 3.0)"
+      ],
+      "License": "file LICENSE",
+      "Encoding": "UTF-8",
+      "LazyData": "true",
+      "RoxygenNote": "5.0.1",
+      "NeedsCompilation": "no",
+      "Author": "Lionel Henry [cre], Pravin Satpute [aut], Steve Matteson [aut], Red Hat, Inc [cph], Google Corporation [cph]",
+      "Maintainer": "Lionel Henry <lionel@rstudio.com>",
+      "Repository": "CRAN",
+      "License_is_FOSS": "yes"
+    },
     "fontawesome": {
       "Package": "fontawesome",
       "Version": "0.5.3",
@@ -6948,6 +6455,34 @@
       "NeedsCompilation": "no",
       "Author": "Richard Iannone [aut, cre] (<https://orcid.org/0000-0003-3925-190X>), Christophe Dervieux [ctb] (<https://orcid.org/0000-0003-4474-2498>), Winston Chang [ctb], Dave Gandy [ctb, cph] (Font-Awesome font), Posit Software, PBC [cph, fnd]",
       "Maintainer": "Richard Iannone <rich@posit.co>",
+      "Repository": "CRAN"
+    },
+    "fontquiver": {
+      "Package": "fontquiver",
+      "Version": "0.2.1",
+      "Source": "Repository",
+      "Title": "Set of Installed Fonts",
+      "Authors@R": "c( person(\"Lionel\", \"Henry\", , \"lionel@rstudio.com\", c(\"cre\", \"aut\")), person(\"RStudio\", role = \"cph\"), person(\"George Douros\", role = \"cph\", comment = \"Symbola font\"))",
+      "Description": "Provides a set of fonts with permissive licences. This is useful when you want to avoid system fonts to make sure your outputs are reproducible.",
+      "Depends": [
+        "R (>= 3.0.0)"
+      ],
+      "Imports": [
+        "fontBitstreamVera (>= 0.1.0)",
+        "fontLiberation (>= 0.1.0)"
+      ],
+      "Suggests": [
+        "testthat",
+        "htmltools"
+      ],
+      "License": "GPL-3 | file LICENSE",
+      "Encoding": "UTF-8",
+      "LazyData": "true",
+      "RoxygenNote": "5.0.1",
+      "Collate": "'font-getters.R' 'fontset.R' 'fontset-bitstream-vera.R' 'fontset-dejavu.R' 'fontset-liberation.R' 'fontset-symbola.R' 'html-dependency.R' 'utils.R'",
+      "NeedsCompilation": "no",
+      "Author": "Lionel Henry [cre, aut], RStudio [cph], George Douros [cph] (Symbola font)",
+      "Maintainer": "Lionel Henry <lionel@rstudio.com>",
       "Repository": "CRAN"
     },
     "forcats": {
@@ -7403,6 +6938,43 @@
       "Maintainer": "Jennifer Bryan <jenny@posit.co>",
       "Repository": "RSPM"
     },
+    "gdtools": {
+      "Package": "gdtools",
+      "Version": "0.5.0",
+      "Source": "Repository",
+      "Title": "Font Metrics and Font Management Utilities for R Graphics",
+      "Authors@R": "c( person(\"David\", \"Gohel\", , \"david.gohel@ardata.fr\", role = c(\"aut\", \"cre\")), person(\"Hadley\", \"Wickham\", , \"hadley@rstudio.com\", role = \"aut\"), person(\"Lionel\", \"Henry\", , \"lionel@rstudio.com\", role = \"aut\"), person(\"Jeroen\", \"Ooms\", , \"jeroen@berkeley.edu\", role = \"aut\", comment = c(ORCID = \"0000-0002-4035-0289\")), person(\"Yixuan\", \"Qiu\", role = \"ctb\"), person(\"R Core Team\", role = \"cph\", comment = \"Cairo code from X11 device\"), person(\"ArData\", role = \"cph\"), person(\"RStudio\", role = \"cph\") )",
+      "Description": "Compute text metrics (width, ascent, descent) using 'Cairo' and 'FreeType', independently of the active graphic device. Font lookup is delegated to 'systemfonts'. Additional utilities let users register 'Google Fonts' or bundled 'Liberation' fonts, check font availability, and assemble 'htmlDependency' objects so that fonts are correctly embedded in 'Shiny' applications, 'R Markdown' documents, and 'htmlwidgets' outputs such as 'ggiraph'.",
+      "License": "GPL-3 | file LICENSE",
+      "URL": "https://davidgohel.github.io/gdtools/",
+      "BugReports": "https://github.com/davidgohel/gdtools/issues",
+      "Depends": [
+        "R (>= 4.0.0)"
+      ],
+      "Imports": [
+        "fontquiver (>= 0.2.0)",
+        "htmltools",
+        "Rcpp (>= 0.12.12)",
+        "systemfonts (>= 1.3.1)",
+        "tools"
+      ],
+      "Suggests": [
+        "curl",
+        "gfonts",
+        "methods",
+        "testthat"
+      ],
+      "LinkingTo": [
+        "Rcpp"
+      ],
+      "Encoding": "UTF-8",
+      "RoxygenNote": "7.3.3",
+      "SystemRequirements": "cairo, freetype2, fontconfig",
+      "NeedsCompilation": "yes",
+      "Author": "David Gohel [aut, cre], Hadley Wickham [aut], Lionel Henry [aut], Jeroen Ooms [aut] (ORCID: <https://orcid.org/0000-0002-4035-0289>), Yixuan Qiu [ctb], R Core Team [cph] (Cairo code from X11 device), ArData [cph], RStudio [cph]",
+      "Maintainer": "David Gohel <david.gohel@ardata.fr>",
+      "Repository": "RSPM"
+    },
     "generics": {
       "Package": "generics",
       "Version": "0.1.4",
@@ -7735,6 +7307,71 @@
       "Author": "Thomas Lin Pedersen [cre, aut] (ORCID: <https://orcid.org/0000-0002-5147-4711>), RStudio [cph]",
       "Repository": "RSPM"
     },
+    "ggformula": {
+      "Package": "ggformula",
+      "Version": "1.0.1",
+      "Source": "Repository",
+      "Title": "Formula Interface to the Grammar of Graphics",
+      "Description": "Provides a formula interface to 'ggplot2' graphics.",
+      "Type": "Package",
+      "Authors@R": "c( person(\"Daniel\", \"Kaplan\", email = \"kaplan@macalester.edu\", role = c(\"aut\")), person(\"Randall\", \"Pruim\", email = \"rpruim@calvin.edu\", role = c(\"aut\",\"cre\")) )",
+      "License": "MIT + file LICENSE",
+      "LazyData": "TRUE",
+      "LazyLoad": "TRUE",
+      "Depends": [
+        "R (>= 4.1)",
+        "ggplot2 (>= 4.0)",
+        "scales",
+        "ggiraph",
+        "ggridges"
+      ],
+      "Imports": [
+        "mosaicCore (>= 0.7.0)",
+        "rlang",
+        "tibble",
+        "stringr",
+        "grid",
+        "labelled"
+      ],
+      "Suggests": [
+        "tidyr",
+        "patchwork",
+        "glue",
+        "mosaicData",
+        "dplyr",
+        "lattice",
+        "mosaic",
+        "palmerpenguins",
+        "testthat",
+        "vdiffr",
+        "knitr",
+        "rmarkdown",
+        "lubridate",
+        "survival",
+        "broom",
+        "hexbin",
+        "maps",
+        "sf",
+        "purrr",
+        "ggthemes",
+        "covr",
+        "ggplot2movies",
+        "interp",
+        "quantreg",
+        "ggforce",
+        "quarto"
+      ],
+      "VignetteBuilder": "quarto",
+      "RoxygenNote": "7.3.3",
+      "Encoding": "UTF-8",
+      "URL": "https://github.com/ProjectMOSAIC/ggformula",
+      "BugReports": "https://github.com/ProjectMOSAIC/ggformula/issues",
+      "Collate": "'MIpop-doc.R' 'formula2aes.R' 'gf_aux.R' 'gf_dist.R' 'layer_factory.R' 'gf_function2d.R' 'gf_functions.R' 'gf_plot.R' 'ggridges.R' 'ggstrings.R' 'newplots.R' 'ggiraph.R' 'ggiraph-themes.R' 'ggiraph-documentation-with-examples.R' 'reexports.R' 'scales.R' 'utils.R' 'relabel.R' 'vdiffr.R' 'ggstance-deprecated.R' 'ggformula-package.R' 'zzz.R'",
+      "NeedsCompilation": "no",
+      "Author": "Daniel Kaplan [aut], Randall Pruim [aut, cre]",
+      "Maintainer": "Randall Pruim <rpruim@calvin.edu>",
+      "Repository": "RSPM"
+    },
     "ggfun": {
       "Package": "ggfun",
       "Version": "0.2.0",
@@ -7775,31 +7412,61 @@
       "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
       "Repository": "RSPM"
     },
-    "ggnewscale": {
-      "Package": "ggnewscale",
-      "Version": "0.5.2",
+    "ggiraph": {
+      "Package": "ggiraph",
+      "Version": "0.9.6",
       "Source": "Repository",
-      "Language": "en-GB",
-      "Title": "Multiple Fill and Colour Scales in 'ggplot2'",
-      "Authors@R": "person(given = \"Elio\", family = \"Campitelli\", role = c(\"cre\", \"aut\"), email = \"eliocampitelli@gmail.com\", comment = c(ORCID = \"0000-0002-7742-9230\"))",
-      "Description": "Use multiple fill and colour scales in 'ggplot2'.",
+      "Type": "Package",
+      "Title": "Make 'ggplot2' Graphics Interactive",
+      "Authors@R": "c( person(\"David\", \"Gohel\", , \"david.gohel@ardata.fr\", role = c(\"aut\", \"cre\")), person(\"Panagiotis\", \"Skintzos\", , \"sigmapi@posteo.net\", role = \"aut\"), person(\"Mike\", \"Bostock\", role = \"cph\", comment = \"d3.js\"), person(\"Speros\", \"Kokenes\", role = \"cph\", comment = \"d3-lasso\"), person(\"Eric\", \"Shull\", role = \"cph\", comment = \"saveSvgAsPng js library\"), person(\"Lee\", \"Thomason\", role = \"cph\", comment = \"TinyXML2\"), person(\"Vladimir\", \"Agafonkin\", role = \"cph\", comment = \"Flatbush\"), person(\"Eric\", \"Book\", role = \"ctb\", comment = \"hline and vline geoms\") )",
+      "Description": "Create interactive 'ggplot2' graphics using 'htmlwidgets'.",
       "License": "GPL-3",
-      "URL": "https://eliocamp.github.io/ggnewscale/, https://github.com/eliocamp/ggnewscale",
-      "BugReports": "https://github.com/eliocamp/ggnewscale/issues",
-      "Encoding": "UTF-8",
+      "URL": "https://davidgohel.github.io/ggiraph/",
+      "BugReports": "https://github.com/davidgohel/ggiraph/issues",
       "Imports": [
-        "ggplot2 (>= 3.5.0)"
+        "cli",
+        "dplyr",
+        "gdtools (>= 0.5.0)",
+        "ggplot2 (>= 4.0.0)",
+        "grid",
+        "htmltools",
+        "htmlwidgets (>= 1.5)",
+        "MASS",
+        "purrr",
+        "Rcpp (>= 1.1.0)",
+        "rlang",
+        "S7 (>= 0.2.0)",
+        "stats",
+        "systemfonts (>= 1.3.1)",
+        "vctrs"
       ],
-      "RoxygenNote": "7.3.2",
       "Suggests": [
-        "testthat",
-        "vdiffr",
-        "covr"
+        "ggbeeswarm",
+        "ggrepel (>= 0.9.1)",
+        "hexbin",
+        "knitr",
+        "maps",
+        "quantreg",
+        "rmarkdown",
+        "sf (>= 1.0)",
+        "shiny",
+        "tinytest",
+        "xml2 (>= 1.0)"
       ],
-      "NeedsCompilation": "no",
-      "Author": "Elio Campitelli [cre, aut] (ORCID: <https://orcid.org/0000-0002-7742-9230>)",
-      "Maintainer": "Elio Campitelli <eliocampitelli@gmail.com>",
-      "Repository": "CRAN"
+      "LinkingTo": [
+        "Rcpp",
+        "systemfonts"
+      ],
+      "VignetteBuilder": "knitr",
+      "Copyright": "See file COPYRIGHTS.",
+      "Encoding": "UTF-8",
+      "RoxygenNote": "7.3.3",
+      "SystemRequirements": "libpng",
+      "Collate": "'RcppExports.R' 'ipar.R' 'utils_ggplot2_performance.R' 'utils_ggplot2.R' 'utils.R' 'annotate_interactive.R' 'annotation_raster_interactive.R' 'utils_css.R' 'fonts.R' 'girafe_options.R' 'default.R' 'dsvg.R' 'dsvg_view.R' 'element_interactive.R' 'facet_interactive.R' 'geom_abline_interactive.R' 'geom_path_interactive.R' 'geom_polygon_interactive.R' 'geom_rect_interactive.R' 'geom_bar_interactive.R' 'geom_bin_2d_interactive.R' 'geom_boxplot_interactive.R' 'geom_col_interactive.R' 'geom_contour_interactive.R' 'geom_count_interactive.R' 'geom_crossbar_interactive.R' 'geom_curve_interactive.R' 'geom_density_2d_interactive.R' 'geom_density_interactive.R' 'geom_dotplot_interactive.R' 'geom_errorbar_interactive.R' 'geom_errorbarh_interactive.R' 'geom_freqpoly_interactive.R' 'geom_hex_interactive.R' 'geom_histogram_interactive.R' 'geom_hline_interactive.R' 'geom_jitter_interactive.R' 'geom_label_interactive.R' 'geom_linerange_interactive.R' 'geom_map_interactive.R' 'geom_point_interactive.R' 'geom_pointrange_interactive.R' 'geom_quantile_interactive.R' 'geom_quasirandom_interactive.R' 'geom_raster_interactive.R' 'geom_ribbon_interactive.R' 'geom_segment_interactive.R' 'geom_sf_interactive.R' 'geom_smooth_interactive.R' 'geom_spoke_interactive.R' 'geom_text_interactive.R' 'geom_text_repel_interactive.R' 'geom_tile_interactive.R' 'geom_violin_interactive.R' 'geom_vline_interactive.R' 'ggiraph.R' 'girafe.R' 'girafe_class.R' 'grob_interactive.R' 'guide_bins_interactive.R' 'guide_colourbar_interactive.R' 'guide_coloursteps_interactive.R' 'guide_interactive.R' 'guide_legend_interactive.R' 'interactive_circle_grob.R' 'interactive_curve_grob.R' 'interactive_path_grob.R' 'interactive_points_grob.R' 'interactive_polygon_grob.R' 'interactive_polyline_grob.R' 'interactive_raster_grob.R' 'interactive_rect_grob.R' 'interactive_roundrect_grob.R' 'interactive_segments_grob.R' 'interactive_text_grob.R' 'labeller_interactive.R' 'layer_interactive.R' 'scale_alpha_interactive.R' 'scale_brewer_interactive.R' 'scale_colour_interactive.R' 'scale_gradient_interactive.R' 'scale_interactive.R' 'scale_linetype_interactive.R' 'scale_manual_interactive.R' 'scale_shape_interactive.R' 'scale_size_interactive.R' 'scale_steps_interactive.R' 'scale_viridis_interactive.R' 'tracers.R' 'utils_data.r'",
+      "NeedsCompilation": "yes",
+      "Author": "David Gohel [aut, cre], Panagiotis Skintzos [aut], Mike Bostock [cph] (d3.js), Speros Kokenes [cph] (d3-lasso), Eric Shull [cph] (saveSvgAsPng js library), Lee Thomason [cph] (TinyXML2), Vladimir Agafonkin [cph] (Flatbush), Eric Book [ctb] (hline and vline geoms)",
+      "Maintainer": "David Gohel <david.gohel@ardata.fr>",
+      "Repository": "RSPM"
     },
     "ggplot2": {
       "Package": "ggplot2",
@@ -8158,105 +7825,6 @@
       "Author": "Constantin Ahlmann-Eltze [aut, cre, ctb] (<https://orcid.org/0000-0002-3762-068X>, @const_ae), Indrajeet Patil [aut, ctb] (<https://orcid.org/0000-0003-1995-6531>, @patilindrajeets)",
       "Maintainer": "Constantin Ahlmann-Eltze <artjom31415@googlemail.com>",
       "Repository": "RSPM"
-    },
-    "ggtangle": {
-      "Package": "ggtangle",
-      "Version": "0.0.7",
-      "Source": "Repository",
-      "Title": "Draw Network with Data",
-      "Authors@R": "c( person(given = \"Guangchuang\", family = \"Yu\", email = \"guangchuangyu@gmail.com\",   role  = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-6485-8781\")))",
-      "Description": "Extends the 'ggplot2' plotting system to support network visualization. Inspired by the 'Method 1' in 'ggtree' (G Yu (2018) <doi:10.1093/molbev/msy194>), 'ggtangle' is designed to work with network associated data.",
-      "Depends": [
-        "R (>= 4.1.0)"
-      ],
-      "Imports": [
-        "ggfun (>= 0.1.7)",
-        "ggplot2",
-        "ggrepel",
-        "igraph",
-        "rlang",
-        "yulab.utils (>= 0.1.7)"
-      ],
-      "Suggests": [
-        "aplot",
-        "cli",
-        "ggnewscale",
-        "ggtree",
-        "knitr",
-        "prettydoc",
-        "rmarkdown",
-        "scatterpie (>= 0.2.4)"
-      ],
-      "VignetteBuilder": "knitr",
-      "License": "Artistic-2.0",
-      "Encoding": "UTF-8",
-      "RoxygenNote": "7.3.2",
-      "NeedsCompilation": "no",
-      "Author": "Guangchuang Yu [aut, cre] (ORCID: <https://orcid.org/0000-0002-6485-8781>)",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
-      "Repository": "CRAN"
-    },
-    "ggtree": {
-      "Package": "ggtree",
-      "Version": "3.16.2",
-      "Source": "Bioconductor",
-      "Type": "Package",
-      "Title": "an R package for visualization of tree and annotation data",
-      "Authors@R": "c( person(\"Guangchuang\", \"Yu\",     email = \"guangchuangyu@gmail.com\", role = c(\"aut\", \"cre\", \"cph\"),  comment = c(ORCID = \"0000-0002-6485-8781\")), person(\"Tommy Tsan-Yuk\", \"Lam\", email = \"tylam.tommy@gmail.com\",   role = c(\"aut\", \"ths\")), person(\"Shuangbin\", \"Xu\",       email = \"xshuangbin@163.com\",      role = \"aut\",  comment = c(ORCID=\"0000-0003-3513-5362\")), person(\"Lin\", \" Li\",            email = \"williamlee2220@qq.com\",   role = \"ctb\"), person(\"Bradley\", \"Jones\",      email = \"bjones@cfenet.ubc.ca\",    role = \"ctb\"), person(\"Justin\", \"Silverman\",   email = \"jsilve24@gmail.com\",      role = \"ctb\"), person(\"Watal M.\", \"Iwasaki\",   email = \"heavy.watal@gmail.com\",   role = \"ctb\"), person(\"Yonghe\", \"Xia\",         email = \"xiayh17@gmail.com\",       role = \"ctb\"), person(\"Ruizhu\", \"Huang\",       email = \"ruizhuRH@gmail.com\",      role = \"ctb\") )",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
-      "Description": "'ggtree' extends the 'ggplot2' plotting system which implemented the grammar of graphics. 'ggtree' is designed for visualization and annotation of phylogenetic trees and other tree-like structures with their annotation data.",
-      "Depends": [
-        "R (>= 3.5.0)"
-      ],
-      "Imports": [
-        "ape",
-        "aplot",
-        "dplyr",
-        "ggplot2 (> 3.3.6)",
-        "grid",
-        "magrittr",
-        "methods",
-        "purrr",
-        "rlang",
-        "ggfun (>= 0.1.7)",
-        "yulab.utils (>= 0.1.6)",
-        "tidyr",
-        "tidytree (>= 0.4.5)",
-        "treeio (>= 1.8.0)",
-        "utils",
-        "scales",
-        "stats",
-        "cli"
-      ],
-      "Suggests": [
-        "emojifont",
-        "ggimage",
-        "ggplotify",
-        "shadowtext",
-        "grDevices",
-        "knitr",
-        "prettydoc",
-        "rmarkdown",
-        "testthat",
-        "tibble",
-        "glue"
-      ],
-      "VignetteBuilder": "knitr",
-      "ByteCompile": "true",
-      "Encoding": "UTF-8",
-      "License": "Artistic-2.0",
-      "URL": "https://www.amazon.com/Integration-Manipulation-Visualization-Phylogenetic-Computational-ebook/dp/B0B5NLZR1Z/ (book), http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12628 (paper)",
-      "BugReports": "https://github.com/YuLab-SMU/ggtree/issues",
-      "biocViews": "Alignment, Annotation, Clustering, DataImport, MultipleSequenceAlignment, Phylogenetics, ReproducibleResearch, Software, Visualization",
-      "RoxygenNote": "7.3.2",
-      "Roxygen": "list(markdown = TRUE)",
-      "git_url": "https://git.bioconductor.org/packages/ggtree",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "21dddbf",
-      "git_last_commit_date": "2025-07-01",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "no",
-      "Author": "Guangchuang Yu [aut, cre, cph] (ORCID: <https://orcid.org/0000-0002-6485-8781>), Tommy Tsan-Yuk Lam [aut, ths], Shuangbin Xu [aut] (ORCID: <https://orcid.org/0000-0003-3513-5362>), Lin Li [ctb], Bradley Jones [ctb], Justin Silverman [ctb], Watal M. Iwasaki [ctb], Yonghe Xia [ctb], Ruizhu Huang [ctb]"
     },
     "gh": {
       "Package": "gh",
@@ -9620,6 +9188,57 @@
       ],
       "Repository": "CRAN"
     },
+    "labelled": {
+      "Package": "labelled",
+      "Version": "2.16.0",
+      "Source": "Repository",
+      "Type": "Package",
+      "Title": "Manipulating Labelled Data",
+      "Maintainer": "Joseph Larmarange <joseph@larmarange.net>",
+      "Authors@R": "c( person(\"Joseph\", \"Larmarange\", email = \"joseph@larmarange.net\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0001-7097-700X\")), person(\"Daniel\", \"Ludecke\", role = \"ctb\"), person(\"Hadley\", \"Wickham\", role = \"ctb\"), person(\"Michal\", \"Bojanowski\", role = \"ctb\"), person(\"François\", \"Briatte\", role = \"ctb\") )",
+      "Description": "Work with labelled data imported from 'SPSS' or 'Stata' with 'haven' or 'foreign'. This package provides useful functions to deal with \"haven_labelled\" and \"haven_labelled_spss\" classes introduced by 'haven' package.",
+      "License": "GPL (>= 3)",
+      "Encoding": "UTF-8",
+      "Depends": [
+        "R (>= 3.2)"
+      ],
+      "Imports": [
+        "haven (>= 2.4.1)",
+        "cli",
+        "dplyr (>= 1.1.0)",
+        "lifecycle",
+        "rlang (>= 1.1.0)",
+        "vctrs",
+        "stringr",
+        "tidyr (>= 1.3.0)",
+        "tidyselect"
+      ],
+      "Suggests": [
+        "gt",
+        "knitr",
+        "rmarkdown",
+        "purrr",
+        "questionr",
+        "snakecase",
+        "spelling",
+        "survey",
+        "testthat (>= 3.2.0)"
+      ],
+      "Enhances": [
+        "memisc"
+      ],
+      "URL": "https://larmarange.github.io/labelled/, https://github.com/larmarange/labelled",
+      "BugReports": "https://github.com/larmarange/labelled/issues",
+      "VignetteBuilder": "knitr",
+      "LazyData": "true",
+      "RoxygenNote": "7.3.3",
+      "Language": "en-US",
+      "Config/testthat/edition": "3",
+      "Config/Needs/check": "memisc",
+      "NeedsCompilation": "no",
+      "Author": "Joseph Larmarange [aut, cre] (ORCID: <https://orcid.org/0000-0001-7097-700X>), Daniel Ludecke [ctb], Hadley Wickham [ctb], Michal Bojanowski [ctb], François Briatte [ctb]",
+      "Repository": "RSPM"
+    },
     "lambda.r": {
       "Package": "lambda.r",
       "Version": "1.2.4",
@@ -10479,56 +10098,148 @@
       "RemoteSha": "4f4239a0afb0dd1941a0359ba6bec95eb0ccf628",
       "Author": "Hannah Pliner [aut], Xiaojie Qiu [aut], Cole Trapnell [aut], Brent Ewing [cre]"
     },
-    "motifmatchr": {
-      "Package": "motifmatchr",
-      "Version": "1.30.0",
-      "Source": "Bioconductor",
+    "mosaic": {
+      "Package": "mosaic",
+      "Version": "1.9.2",
+      "Source": "Repository",
       "Type": "Package",
-      "Title": "Fast Motif Matching in R",
-      "Date": "2017-03-08",
-      "Authors@R": "c( person(\"Alicia\", \"Schep\", email = \"aschep@gmail.com\", role = c(\"aut\",\"cre\")), person(\"Stanford University\", role = \"cph\"))",
-      "Maintainer": "Alicia Schep <aschep@gmail.com>",
-      "Description": "Quickly find motif matches for many motifs and many sequences. Wraps C++ code from the MOODS motif calling library, which was developed by Pasi Rastas, Janne Korhonen, and Petri Martinmäki.",
-      "License": "GPL-3 + file LICENSE",
-      "Imports": [
-        "Matrix",
-        "Rcpp",
-        "methods",
-        "TFBSTools",
-        "Biostrings",
-        "BSgenome",
-        "S4Vectors",
-        "SummarizedExperiment",
-        "GenomicRanges",
-        "IRanges",
-        "Rsamtools",
-        "GenomeInfoDb"
-      ],
+      "Title": "Project MOSAIC Statistics and Mathematics Teaching Utilities",
+      "Description": "Data sets and utilities from Project MOSAIC (<http://www.mosaic-web.org>) used to teach mathematics, statistics, computation and modeling.  Funded by the NSF, Project MOSAIC is a community of educators working to tie together aspects of quantitative work that students in science, technology, engineering and mathematics will need in their professional lives, but which are usually taught in isolation, if at all.",
+      "Authors@R": "c( person(given = \"Randall\",  family = \"Pruim\", email = \"rpruim@calvin.edu\", role = c(\"aut\", \"cre\")),  person(given = \"Daniel T.\",   family = \"Kaplan\", email = \"dtkaplan@macalester.edu\", role = \"aut\"),  person(given = \"Nicholas J.\", family = \"Horton\", email = \"nhorton@amherst.edu\", role = \"aut\") )",
       "Depends": [
-        "R (>= 3.3)"
+        "R (>= 4.1)"
+      ],
+      "Imports": [
+        "dplyr",
+        "tibble",
+        "lattice (>= 0.20-21)",
+        "ggformula",
+        "mosaicData",
+        "Matrix",
+        "mosaicCore (>= 0.7.0)",
+        "ggplot2",
+        "rlang (>= 0.4.7)",
+        "purrr",
+        "MASS",
+        "grid",
+        "tidyr",
+        "methods",
+        "utils"
       ],
       "Suggests": [
-        "testthat",
+        "ggstance",
+        "ggridges",
+        "vdiffr",
+        "lubridate",
+        "magrittr",
+        "NHANES",
+        "RCurl",
+        "sp",
+        "vcd",
+        "testthat (>= 3.0.0)",
         "knitr",
+        "tools",
+        "parallel",
+        "mapproj",
+        "rgl",
         "rmarkdown",
-        "BSgenome.Hsapiens.UCSC.hg19"
+        "covr",
+        "formatR",
+        "palmerpenguins",
+        "ggrepel",
+        "readr",
+        "ggdendro",
+        "gridExtra",
+        "splines",
+        "latticeExtra",
+        "glue",
+        "broom",
+        "leaflet"
       ],
-      "biocViews": "MotifAnnotation",
-      "LinkingTo": [
-        "Rcpp",
-        "RcppArmadillo"
+      "Enhances": [
+        "manipulate"
       ],
-      "SystemRequirements": "C++11",
-      "RoxygenNote": "6.0.1",
       "VignetteBuilder": "knitr",
+      "License": "GPL (>= 2)",
+      "LazyLoad": "yes",
+      "LazyData": "yes",
+      "URL": "https://github.com/ProjectMOSAIC/mosaic, https://www.mosaic-web.org/mosaic/",
+      "BugReports": "https://github.com/ProjectMOSAIC/mosaic/issues",
+      "RoxygenNote": "7.3.2",
       "Encoding": "UTF-8",
-      "git_url": "https://git.bioconductor.org/packages/motifmatchr",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "662d824",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "yes",
-      "Author": "Alicia Schep [aut, cre], Stanford University [cph]"
+      "Config/testthat/edition": "3",
+      "NeedsCompilation": "no",
+      "Author": "Randall Pruim [aut, cre], Daniel T. Kaplan [aut], Nicholas J. Horton [aut]",
+      "Maintainer": "Randall Pruim <rpruim@calvin.edu>",
+      "Repository": "CRAN"
+    },
+    "mosaicCore": {
+      "Package": "mosaicCore",
+      "Version": "0.9.5",
+      "Source": "Repository",
+      "Type": "Package",
+      "Title": "Common Utilities for Other MOSAIC-Family Packages",
+      "Depends": [
+        "R (>= 4.1.0)"
+      ],
+      "Imports": [
+        "stats",
+        "dplyr",
+        "rlang",
+        "tidyr",
+        "MASS"
+      ],
+      "Suggests": [
+        "mosaicData",
+        "mosaic",
+        "ggformula",
+        "NHANES",
+        "testthat",
+        "mosaicCalc (>= 0.5.9)"
+      ],
+      "Authors@R": "c(person(given = \"Randall\", family = \"Pruim\", role = c(\"aut\", \"cre\"), email = \"rpruim@calvin.edu\"), person(given = c(\"Daniel\", \"T.\"), family = \"Kaplan\", role = \"aut\", email = \"kaplan@macalester.edu\"), person(given = c(\"Nicholas\", \"J.\"), family = \"Horton\", role = \"aut\", email = \"nhorton@amherst.edu\"))",
+      "Description": "Common utilities used in other MOSAIC-family packages are  collected here.",
+      "License": "GPL (>= 2)",
+      "LazyLoad": "yes",
+      "URL": "https://github.com/ProjectMOSAIC/mosaicCore",
+      "BugReports": "https://github.com/ProjectMOSAIC/mosaicCore/issues",
+      "RoxygenNote": "7.3.2",
+      "Encoding": "UTF-8",
+      "NeedsCompilation": "no",
+      "Author": "Randall Pruim [aut, cre], Daniel T. Kaplan [aut], Nicholas J. Horton [aut]",
+      "Maintainer": "Randall Pruim <rpruim@calvin.edu>",
+      "Repository": "RSPM"
+    },
+    "mosaicData": {
+      "Package": "mosaicData",
+      "Version": "0.20.4",
+      "Source": "Repository",
+      "Type": "Package",
+      "Title": "Project MOSAIC Data Sets",
+      "Depends": [
+        "R (>= 4.1.0)"
+      ],
+      "Suggests": [
+        "lattice",
+        "mosaic",
+        "reshape2",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "ggformula"
+      ],
+      "Author": "Randall Pruim <rpruim@calvin.edu>, Daniel Kaplan <kaplan@macalester.edu>, Nicholas Horton <nhorton@amherst.edu>",
+      "Maintainer": "Randall Pruim <rpruim@calvin.edu>",
+      "Description": "Data sets from Project MOSAIC (<http://www.mosaic-web.org>) used to teach mathematics, statistics, computation and modeling.  Funded by the NSF, Project MOSAIC is a community of educators working to tie together aspects of quantitative work that students in science, technology, engineering and mathematics will need in their professional lives, but which are usually taught in isolation, if at all.",
+      "License": "GPL (>= 2)",
+      "LazyLoad": "yes",
+      "LazyData": "yes",
+      "RoxygenNote": "7.2.3",
+      "Encoding": "UTF-8",
+      "URL": "https://github.com/ProjectMOSAIC/mosaicData",
+      "BugReports": "https://github.com/ProjectMOSAIC/mosaicData/issues",
+      "NeedsCompilation": "no",
+      "Repository": "CRAN"
     },
     "nlme": {
       "Package": "nlme",
@@ -11279,31 +10990,6 @@
       "Maintainer": "Carson Sievert <cpsievert1@gmail.com>",
       "Repository": "RSPM"
     },
-    "plotrix": {
-      "Package": "plotrix",
-      "Version": "3.8-13",
-      "Source": "Repository",
-      "Title": "Various Plotting Functions",
-      "Authors@R": "c( person(\"Jim\", \"Lemon\", role = \"aut\"), person(\"Ben\", \"Bolker\", role = \"ctb\"), person(\"Sander\", \"Oom\", role = \"ctb\"), person(\"Eduardo\", \"Klein\", role = \"ctb\"), person(\"Barry\", \"Rowlingson\", role = \"ctb\"), person(\"Hadley\", \"Wickham\", role = \"ctb\"), person(\"Anupam\", \"Tyagi\", role = \"ctb\"), person(\"Olivier\", \"Eterradossi\", role = \"ctb\"), person(\"Gabor\", \"Grothendieck\", role = \"ctb\"), person(\"Michael\", \"Toews\", role = \"ctb\"), person(\"John\", \"Kane\", role = \"ctb\"), person(\"Rolf\", \"Turner\", role = \"ctb\"), person(\"Carl\", \"Witthoft\", role = \"ctb\"), person(\"Julian\", \"Stander\", role = \"ctb\"), person(\"Thomas\", \"Petzoldt\", role = \"ctb\"), person(\"Remko\", \"Duursma\", role = \"ctb\"), person(\"Elisa\", \"Biancotto\", role = \"ctb\"), person(\"Ofir\", \"Levy\", role = \"ctb\"), person(\"Christophe\", \"Dutang\", role = \"ctb\"), person(\"Peter\", \"Solymos\", role = \"ctb\"), person(\"Robby\", \"Engelmann\", role = \"ctb\"), person(\"Michael\", \"Hecker\", role = \"ctb\"), person(\"Felix\", \"Steinbeck\", role = \"ctb\"), person(\"Hans\", \"Borchers\", role = \"ctb\"), person(\"Henrik\", \"Singmann\", role = \"ctb\"), person(\"Ted\", \"Toal\", role = \"ctb\"), person(\"Derek\", \"Ogle\", role = \"ctb\"), person(\"Darshan\", \"Baral\", role = \"ctb\"), person(\"Ulrike\", \"Groemping\", role = \"ctb\"), person(\"Bill\", \"Venables\", role = \"ctb\"), person(family = \"The CRAN Team\", role = \"ctb\"), person(\"Duncan\", \"Murdoch\", email = \"murdoch.duncan@gmail.com\", role = c(\"ctb\", \"cre\")))",
-      "Imports": [
-        "grDevices",
-        "graphics",
-        "stats",
-        "utils"
-      ],
-      "Description": "Lots of plots, various labeling, axis and color scaling functions. The author/maintainer died in September 2023.",
-      "License": "GPL (>= 2)",
-      "NeedsCompilation": "no",
-      "Depends": [
-        "R (>= 3.5.0)"
-      ],
-      "Repository": "RSPM",
-      "URL": "https://plotrix.github.io/plotrix/, https://github.com/plotrix/plotrix",
-      "BugReports": "https://github.com/plotrix/plotrix/issues",
-      "Author": "Jim Lemon [aut], Ben Bolker [ctb], Sander Oom [ctb], Eduardo Klein [ctb], Barry Rowlingson [ctb], Hadley Wickham [ctb], Anupam Tyagi [ctb], Olivier Eterradossi [ctb], Gabor Grothendieck [ctb], Michael Toews [ctb], John Kane [ctb], Rolf Turner [ctb], Carl Witthoft [ctb], Julian Stander [ctb], Thomas Petzoldt [ctb], Remko Duursma [ctb], Elisa Biancotto [ctb], Ofir Levy [ctb], Christophe Dutang [ctb], Peter Solymos [ctb], Robby Engelmann [ctb], Michael Hecker [ctb], Felix Steinbeck [ctb], Hans Borchers [ctb], Henrik Singmann [ctb], Ted Toal [ctb], Derek Ogle [ctb], Darshan Baral [ctb], Ulrike Groemping [ctb], Bill Venables [ctb], The CRAN Team [ctb], Duncan Murdoch [ctb, cre]",
-      "Maintainer": "Duncan Murdoch <murdoch.duncan@gmail.com>",
-      "Encoding": "UTF-8"
-    },
     "plyr": {
       "Package": "plyr",
       "Version": "1.8.9",
@@ -11837,50 +11523,6 @@
       "Maintainer": "Hadley Wickham <hadley@posit.co>",
       "Repository": "RSPM"
     },
-    "pwalign": {
-      "Package": "pwalign",
-      "Version": "1.4.0",
-      "Source": "Bioconductor",
-      "Title": "Perform pairwise sequence alignments",
-      "Description": "The two main functions in the package are pairwiseAlignment() and stringDist(). The former solves (Needleman-Wunsch) global alignment, (Smith-Waterman) local alignment, and (ends-free) overlap alignment problems. The latter computes the Levenshtein edit distance or pairwise alignment score matrix for a set of strings.",
-      "biocViews": "Alignment, SequenceMatching, Sequencing, Genetics",
-      "URL": "https://bioconductor.org/packages/pwalign",
-      "BugReports": "https://github.com/Bioconductor/pwalign/issues",
-      "License": "Artistic-2.0",
-      "Encoding": "UTF-8",
-      "Authors@R": "c( person(\"Patrick\", \"Aboyoun\", role=\"aut\"), person(\"Robert\", \"Gentleman\", role=\"aut\"), person(\"Hervé\", \"Pagès\", role=\"cre\", email=\"hpages.on.github@gmail.com\", comment=c(ORCID=\"0009-0002-8272-4522\")))",
-      "Depends": [
-        "BiocGenerics",
-        "S4Vectors",
-        "IRanges",
-        "Biostrings (>= 2.71.5)"
-      ],
-      "Imports": [
-        "methods",
-        "utils"
-      ],
-      "LinkingTo": [
-        "S4Vectors",
-        "IRanges",
-        "XVector",
-        "Biostrings"
-      ],
-      "Enhances": [
-        "Rmpi"
-      ],
-      "Suggests": [
-        "RUnit"
-      ],
-      "Collate": "00datacache.R utils.R InDel-class.R AlignedXStringSet-class.R PairwiseAlignments-class.R PairwiseAlignmentsSingleSubject-class.R PairwiseAlignments-io.R align-utils.R pid.R substitution_matrices.R pairwiseAlignment.R stringDist.R zzz.R",
-      "git_url": "https://git.bioconductor.org/packages/pwalign",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "9842dde",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "yes",
-      "Author": "Patrick Aboyoun [aut], Robert Gentleman [aut], Hervé Pagès [cre] (ORCID: <https://orcid.org/0009-0002-8272-4522>)",
-      "Maintainer": "Hervé Pagès <hpages.on.github@gmail.com>"
-    },
     "qs": {
       "Package": "qs",
       "Version": "0.27.3",
@@ -11981,41 +11623,6 @@
       "VignetteBuilder": "R.rsp",
       "Author": "Roger Koenker [cre, aut], Stephen Portnoy [ctb] (Contributions to Censored QR code), Pin Tian Ng [ctb] (Contributions to Sparse QR code), Blaise Melly [ctb] (Contributions to preprocessing code), Achim Zeileis [ctb] (Contributions to dynrq code essentially identical to his dynlm code), Philip Grosjean [ctb] (Contributions to nlrq code), Cleve Moler [ctb] (author of several linpack routines), Yousef Saad [ctb] (author of sparskit2), Victor Chernozhukov [ctb] (contributions to extreme value inference code), Ivan Fernandez-Val [ctb] (contributions to extreme value inference code), Martin Maechler [ctb] (tweaks (src/chlfct.f, 'tiny','Large'), <https://orcid.org/0000-0002-8685-9910>), Brian D Ripley [trl, ctb] (Initial (2001) R port from S (to my everlasting shame -- how could I have been so slow to adopt R!) and for numerous other suggestions and useful advice)",
       "Encoding": "UTF-8"
-    },
-    "qvalue": {
-      "Package": "qvalue",
-      "Version": "2.40.0",
-      "Source": "Bioconductor",
-      "Type": "Package",
-      "Title": "Q-value estimation for false discovery rate control",
-      "Date": "2015-03-24",
-      "Authors@R": "as.person(c( \"John D. Storey <jdstorey@princeton.edu> [aut, cre]\",  \"Andrew J. Bass <ajbass@emory.edu> [aut]\",  \"Alan Dabney [aut]\", \"David Robinson [aut]\", \"Gregory Warnes [ctb]\" ))",
-      "Maintainer": "John D. Storey <jstorey@princeton.edu>, Andrew J. Bass <ajbass@emory.edu>",
-      "biocViews": "MultipleComparisons",
-      "Description": "This package takes a list of p-values resulting from the simultaneous testing of many hypotheses and estimates their q-values and local FDR values. The q-value of a test measures the proportion of false positives incurred (called the false discovery rate) when that particular test is called significant. The local FDR measures the posterior probability the null hypothesis is true given the test's p-value. Various plots are automatically generated, allowing one to make sensible significance cut-offs. Several mathematical results have recently been shown on the conservative accuracy of the estimated q-values from this software. The software can be applied to problems in genomics, brain imaging, astrophysics, and data mining.",
-      "VignetteBuilder": "knitr",
-      "Imports": [
-        "splines",
-        "ggplot2",
-        "grid",
-        "reshape2"
-      ],
-      "Suggests": [
-        "knitr"
-      ],
-      "Depends": [
-        "R(>= 2.10)"
-      ],
-      "URL": "http://github.com/jdstorey/qvalue",
-      "License": "LGPL",
-      "RoxygenNote": "5.0.1",
-      "git_url": "https://git.bioconductor.org/packages/qvalue",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "09da9f4",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "no",
-      "Author": "John D. Storey [aut, cre], Andrew J. Bass [aut], Alan Dabney [aut], David Robinson [aut], Gregory Warnes [ctb]"
     },
     "ragg": {
       "Package": "ragg",
@@ -12754,6 +12361,39 @@
       "Maintainer": "Lionel Henry <lionel@posit.co>",
       "Repository": "RSPM"
     },
+    "rlist": {
+      "Package": "rlist",
+      "Version": "0.4.6.2",
+      "Source": "Repository",
+      "Type": "Package",
+      "Title": "A Toolbox for Non-Tabular Data Manipulation",
+      "Author": "Kun Ren <ken@renkun.me>",
+      "Maintainer": "Kun Ren <ken@renkun.me>",
+      "Description": "Provides a set of functions for data manipulation with list objects, including mapping, filtering, grouping, sorting, updating, searching, and other useful functions. Most functions are designed to be pipeline friendly so that data processing with lists can be chained.",
+      "Depends": [
+        "R (>= 2.15)"
+      ],
+      "Date": "2021-09-02",
+      "Suggests": [
+        "testthat",
+        "stringdist"
+      ],
+      "Imports": [
+        "yaml",
+        "jsonlite",
+        "XML",
+        "data.table"
+      ],
+      "License": "MIT + file LICENSE",
+      "URL": "https://renkun-ken.github.io/rlist/, https://github.com/renkun-ken/rlist, https://renkun-ken.github.io/rlist-tutorial/",
+      "BugReports": "https://github.com/renkun-ken/rlist/issues",
+      "ByteCompile": "TRUE",
+      "LazyData": "true",
+      "RoxygenNote": "7.1.1",
+      "Encoding": "UTF-8",
+      "NeedsCompilation": "no",
+      "Repository": "CRAN"
+    },
     "rmarkdown": {
       "Package": "rmarkdown",
       "Version": "2.30",
@@ -13342,44 +12982,6 @@
       "Maintainer": "Mirek Kratochvil <exa.exa@gmail.com>",
       "Repository": "CRAN"
     },
-    "scatterpie": {
-      "Package": "scatterpie",
-      "Version": "0.2.5",
-      "Source": "Repository",
-      "Title": "Scatter Pie Plot",
-      "Authors@R": "c( person(given = \"Guangchuang\", family = \"Yu\",  email = \"guangchuangyu@gmail.com\", role  = c(\"aut\", \"cre\"),  comment = c(ORCID = \"0000-0002-6485-8781\")), person(given = \"Shuangbin\",   family = \"Xu\",        email = \"xshuangbin@163.com\",      role = \"ctb\",  comment = c(ORCID=\"0000-0003-3513-5362\")) )",
-      "Description": "Creates scatterpie plots, especially useful for plotting pies on a map.",
-      "Depends": [
-        "R (>= 4.1.0)",
-        "ggplot2"
-      ],
-      "Imports": [
-        "ggforce",
-        "rlang",
-        "ggfun",
-        "stats",
-        "tidyr",
-        "dplyr",
-        "utils",
-        "yulab.utils (>= 0.1.6)"
-      ],
-      "Suggests": [
-        "knitr",
-        "rmarkdown",
-        "prettydoc",
-        "maps",
-        "scales",
-        "cli"
-      ],
-      "VignetteBuilder": "knitr",
-      "License": "Artistic-2.0",
-      "Encoding": "UTF-8",
-      "RoxygenNote": "7.3.2",
-      "NeedsCompilation": "no",
-      "Author": "Guangchuang Yu [aut, cre] (ORCID: <https://orcid.org/0000-0002-6485-8781>), Shuangbin Xu [ctb] (ORCID: <https://orcid.org/0000-0003-3513-5362>)",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
-      "Repository": "CRAN"
-    },
     "sctransform": {
       "Package": "sctransform",
       "Version": "0.4.3",
@@ -13518,46 +13120,6 @@
       "Maintainer": "Simon Potter <simon@sjp.co.nz>",
       "Repository": "RSPM",
       "Encoding": "UTF-8"
-    },
-    "seqLogo": {
-      "Package": "seqLogo",
-      "Version": "1.76.0",
-      "Source": "Bioconductor",
-      "Title": "Sequence logos for DNA sequence alignments",
-      "Authors@R": "c(person(given=\"Oliver\", family=\"Bembom\",  role = c(\"aut\"), email = \"oliver.bembom@gmail.com\"), person(given=\"Robert\", family=\"Ivanek\",  role=c(\"aut\", \"cre\"), email=\"robert.ivanek@unibas.ch\",  comment=c(ORCID=\"0000-0002-8403-056X\")))",
-      "Description": "seqLogo takes the position weight matrix of a DNA sequence  motif and plots the corresponding sequence logo as introduced  by Schneider and Stephens (1990).",
-      "LazyLoad": "yes",
-      "Encoding": "UTF-8",
-      "Roxygen": "list(markdown = TRUE)",
-      "RoxygenNote": "7.1.2",
-      "Imports": [
-        "stats4",
-        "grDevices"
-      ],
-      "Depends": [
-        "R (>= 4.2)",
-        "methods",
-        "grid"
-      ],
-      "Suggests": [
-        "knitr",
-        "BiocStyle",
-        "rmarkdown",
-        "testthat"
-      ],
-      "BugReports": "https://github.com/ivanek/seqLogo/issues",
-      "VignetteBuilder": "knitr",
-      "Collate": "AllClasses.R AllGenerics.R pwm.R seqLogo.R",
-      "License": "LGPL (>= 2)",
-      "biocViews": "SequenceMatching",
-      "git_url": "https://git.bioconductor.org/packages/seqLogo",
-      "git_branch": "RELEASE_3_22",
-      "git_last_commit": "5d40dcb",
-      "git_last_commit_date": "2025-10-29",
-      "Repository": "Bioconductor 3.22",
-      "NeedsCompilation": "no",
-      "Author": "Oliver Bembom [aut], Robert Ivanek [aut, cre] (ORCID: <https://orcid.org/0000-0002-8403-056X>)",
-      "Maintainer": "Robert Ivanek <robert.ivanek@unibas.ch>"
     },
     "sessioninfo": {
       "Package": "sessioninfo",
@@ -13847,6 +13409,60 @@
       "Author": "Davis Vaughan [aut, cre], Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)",
       "Maintainer": "Davis Vaughan <davis@posit.co>",
       "Repository": "RSPM"
+    },
+    "slingshot": {
+      "Package": "slingshot",
+      "Version": "2.16.0",
+      "Source": "Bioconductor",
+      "Title": "Tools for ordering single-cell sequencing",
+      "Description": "Provides functions for inferring continuous, branching  lineage structures in low-dimensional data. Slingshot was designed to model developmental trajectories in single-cell RNA sequencing  data and serve as a component in an analysis pipeline after  dimensionality reduction and clustering. It is flexible enough to  handle arbitrarily many branching events and allows for the  incorporation of prior knowledge through supervised graph  construction.",
+      "Authors@R": "c( person(\"Kelly\", \"Street\", email = \"street.kelly@gmail.com\", role = c(\"aut\", \"cre\", \"cph\")), person(\"Davide\",\"Risso\", role = \"aut\",email = \"risso.davide@gmail.com\"), person(\"Diya\",\"Das\", role = \"aut\", email = \"diyadas@berkeley.edu\"), person(\"Sandrine\",\"Dudoit\", role = \"ths\", email = \"sandrine@stat.berkeley.edu\"), person(\"Koen\",\"Van den Berge\", role = \"ctb\"), person( \"Robrecht\",  \"Cannoodt\",  email = \"rcannood@gmail.com\",  role = c(\"ctb\"), comment = c(ORCID = \"0000-0003-3641-729X\", github = \"rcannood\") ))",
+      "License": "Artistic-2.0",
+      "Depends": [
+        "R (>= 4.0)",
+        "princurve (>= 2.0.4)",
+        "stats",
+        "TrajectoryUtils"
+      ],
+      "Imports": [
+        "graphics",
+        "grDevices",
+        "igraph",
+        "matrixStats",
+        "methods",
+        "S4Vectors",
+        "SingleCellExperiment",
+        "SummarizedExperiment"
+      ],
+      "Suggests": [
+        "BiocGenerics",
+        "BiocStyle",
+        "clusterExperiment",
+        "DelayedMatrixStats",
+        "knitr",
+        "mclust",
+        "mgcv",
+        "RColorBrewer",
+        "rgl",
+        "rmarkdown",
+        "testthat",
+        "uwot",
+        "covr"
+      ],
+      "VignetteBuilder": "knitr",
+      "LazyData": "false",
+      "RoxygenNote": "7.2.0",
+      "Encoding": "UTF-8",
+      "biocViews": "Clustering, DifferentialExpression, GeneExpression, RNASeq, Sequencing, Software, Sequencing, SingleCell, Transcriptomics, Visualization",
+      "BugReports": "https://github.com/kstreet13/slingshot/issues",
+      "git_url": "https://git.bioconductor.org/packages/slingshot",
+      "git_branch": "RELEASE_3_21",
+      "git_last_commit": "79e32b0",
+      "git_last_commit_date": "2025-04-15",
+      "Repository": "Bioconductor 3.21",
+      "NeedsCompilation": "no",
+      "Author": "Kelly Street [aut, cre, cph], Davide Risso [aut], Diya Das [aut], Sandrine Dudoit [ths], Koen Van den Berge [ctb], Robrecht Cannoodt [ctb] (ORCID: <https://orcid.org/0000-0003-3641-729X>, github: rcannood)",
+      "Maintainer": "Kelly Street <street.kelly@gmail.com>"
     },
     "sm": {
       "Package": "sm",
@@ -14990,49 +14606,6 @@
       "Maintainer": "Lionel Henry <lionel@posit.co>",
       "Repository": "CRAN"
     },
-    "tidytree": {
-      "Package": "tidytree",
-      "Version": "0.4.6",
-      "Source": "Repository",
-      "Title": "A Tidy Tool for Phylogenetic Tree Data Manipulation",
-      "Authors@R": "c( person(\"Guangchuang\", \"Yu\",   email = \"guangchuangyu@gmail.com\", role = c(\"aut\", \"cre\", \"cph\"), comment = c(ORCID = \"0000-0002-6485-8781\")), person(\"Bradley\", \"Jones\",    email = \"brj1@sfu.ca\",             role = \"ctb\"), person(\"Zebulun\", \"Arendsee\", email = \"zbwrnz@gmail.com\",        role = \"ctb\") )",
-      "Description": "Phylogenetic tree generally contains multiple components including node, edge, branch and associated data. 'tidytree' provides an approach to convert tree object to tidy data frame as well as provides tidy interfaces to manipulate tree data.",
-      "Depends": [
-        "R (>= 3.4.0)"
-      ],
-      "Imports": [
-        "ape",
-        "dplyr",
-        "lazyeval",
-        "magrittr",
-        "methods",
-        "rlang",
-        "tibble",
-        "tidyr",
-        "tidyselect",
-        "yulab.utils (>= 0.0.4)",
-        "pillar",
-        "cli"
-      ],
-      "Suggests": [
-        "knitr",
-        "rmarkdown",
-        "prettydoc",
-        "testthat",
-        "utils"
-      ],
-      "VignetteBuilder": "knitr",
-      "ByteCompile": "true",
-      "License": "Artistic-2.0",
-      "URL": "https://www.amazon.com/Integration-Manipulation-Visualization-Phylogenetic-Computational-ebook/dp/B0B5NLZR1Z/",
-      "BugReports": "https://github.com/YuLab-SMU/tidytree/issues",
-      "Encoding": "UTF-8",
-      "RoxygenNote": "7.2.3",
-      "NeedsCompilation": "no",
-      "Author": "Guangchuang Yu [aut, cre, cph] (<https://orcid.org/0000-0002-6485-8781>), Bradley Jones [ctb], Zebulun Arendsee [ctb]",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
-      "Repository": "CRAN"
-    },
     "tidyverse": {
       "Package": "tidyverse",
       "Version": "2.0.0",
@@ -15177,63 +14750,6 @@
       "Author": "Yihui Xie [aut, cre, cph] (ORCID: <https://orcid.org/0000-0003-0645-5666>), Posit Software, PBC [cph, fnd], Christophe Dervieux [ctb] (ORCID: <https://orcid.org/0000-0003-4474-2498>), Devon Ryan [ctb] (ORCID: <https://orcid.org/0000-0002-8549-0971>), Ethan Heinzen [ctb], Fernando Cagua [ctb]",
       "Maintainer": "Yihui Xie <xie@yihui.name>",
       "Repository": "CRAN"
-    },
-    "treeio": {
-      "Package": "treeio",
-      "Version": "1.32.0",
-      "Source": "Bioconductor",
-      "Title": "Base Classes and Functions for Phylogenetic Tree Input and Output",
-      "Authors@R": "c( person(\"Guangchuang\", \"Yu\",     email = \"guangchuangyu@gmail.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-6485-8781\")), person(\"Tommy Tsan-Yuk\", \"Lam\", email = \"tylam.tommy@gmail.com\",   role = c(\"ctb\", \"ths\")), person(\"Shuangbin\", \"Xu\",       email = \"xshuangbin@163.com\",      role = \"ctb\",           comment = c(ORCID=\"0000-0003-3513-5362\")), person(\"Bradley\", \"Jones\",      email = \"brj1@sfu.ca\",             role = \"ctb\"), person(\"Casey\", \"Dunn\",         email = \"casey_dunn@brown.edu\",    role = \"ctb\"), person(\"Tyler\", \"Bradley\",      email = \"tcb85@drexel.edu\",        role = \"ctb\"), person(\"Konstantinos\", \"Geles\", email = \"konstantinos.geles@studenti.unicz.it\", role = \"ctb\") )",
-      "Description": "'treeio' is an R package to make it easier to import and store phylogenetic tree with associated data; and to link external data from different sources to phylogeny. It also supports exporting phylogenetic tree with heterogeneous associated data to a single tree file and can be served as a platform for merging tree with associated data and converting file formats.",
-      "Depends": [
-        "R (>= 4.1.0)"
-      ],
-      "Imports": [
-        "ape",
-        "dplyr",
-        "jsonlite",
-        "magrittr",
-        "methods",
-        "rlang",
-        "stats",
-        "tibble",
-        "tidytree (>= 0.4.5)",
-        "utils",
-        "yulab.utils (>= 0.1.6)"
-      ],
-      "Suggests": [
-        "Biostrings",
-        "cli",
-        "ggplot2",
-        "ggtree",
-        "igraph",
-        "knitr",
-        "rmarkdown",
-        "phangorn",
-        "prettydoc",
-        "purrr",
-        "testthat",
-        "tidyr",
-        "vroom",
-        "xml2",
-        "yaml"
-      ],
-      "VignetteBuilder": "knitr",
-      "ByteCompile": "true",
-      "License": "Artistic-2.0",
-      "Encoding": "UTF-8",
-      "URL": "https://yulab-smu.top/contribution-tree-data/",
-      "BugReports": "https://github.com/YuLab-SMU/treeio/issues",
-      "biocViews": "Software, Annotation, Clustering, DataImport, DataRepresentation, Alignment, MultipleSequenceAlignment, Phylogenetics",
-      "RoxygenNote": "7.3.2",
-      "git_url": "https://git.bioconductor.org/packages/treeio",
-      "git_branch": "RELEASE_3_21",
-      "git_last_commit": "3a8ed45",
-      "git_last_commit_date": "2025-04-15",
-      "Repository": "Bioconductor 3.21",
-      "NeedsCompilation": "no",
-      "Author": "Guangchuang Yu [aut, cre] (ORCID: <https://orcid.org/0000-0002-6485-8781>), Tommy Tsan-Yuk Lam [ctb, ths], Shuangbin Xu [ctb] (ORCID: <https://orcid.org/0000-0003-3513-5362>), Bradley Jones [ctb], Casey Dunn [ctb], Tyler Bradley [ctb], Konstantinos Geles [ctb]",
-      "Maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>"
     },
     "tweenr": {
       "Package": "tweenr",

@@ -28,7 +28,7 @@ dev.off()
 # Initial ATAC clustering
 merged <- RunUMAP(merged,
                   reduction = "lsi",
-                  dims = 2:40,
+                  dims = 2:30,
                   reduction.name = "atac.umap",
                   reduction.key = "atacUMAP_")
 pdf("./output/1-13-26/ATAC/UMAP_ATAC_batch.pdf", width = 8, height = 8)
@@ -46,7 +46,7 @@ dev.off()
 merged <- RunHarmony(merged,
                      assay.use = "ATAC",
                      group.by.vars = "sample_id", 
-                     dims.use = 2:30,
+                     dims.use = 2:20,
                      reduction = "lsi",
                      reduction.save = "harmony_ATAC",
                      project.dim = FALSE,

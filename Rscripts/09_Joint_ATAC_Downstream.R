@@ -15,10 +15,11 @@ library(SeuratExtend)
 set.seed(1234) 
 library(future)
 options(future.globals.maxSize = 63 * 1024^3)
-setwd("/ix1/ialdiri/Abdullah/SingleCell/Sox2_cKO_Multiome")
+# setwd("/ix1/ialdiri/Abdullah/SingleCell/Sox2_cKO_Multiome")
 
-merged <- qread("./data/RObjects/1-29_LinkPeaks.qs")
-# merged <- qread("./data/RObjects/2-25_AddChromatinModule.qs") # newest version
+# merged <- qread("./data/RObjects/1-29_LinkPeaks.qs")
+merged <- qread("./data/RObjects/2-25_AddChromatinModule.qs") # newest version
+# qsave(merged, "./data/RObjects/4-7_Multiome.qs", preset = "high")
 
 # Calculate FRIP Score
 frags <- Fragments(merged)
@@ -725,6 +726,50 @@ print(p1 | p2)
 print(p3)
 print(p4)
 dev.off()
+
+
+
+
+
+#* CoveragePlots of specific regions
+genes <- c("Mybl1","Ascl1")
+upstream <- c(20000, 45000)
+downstream <- c(5000, 10000)
+
+bw <- list("SOX2 C&R"="/ix1/ialdiri/Abdullah/CR-ChIP/bamCovBW/SOX2/SOX2_S1_R1.bigWig")
+DefaultAssay(merged) <- "SCT"
+Idents(merged) <- merged$JCT_condition
+idents.sub <- c("CMZ_Like_1_WT", "CMZ_Like_1_cKO",
+                "CMZ_Like_2_WT", "CMZ_Like_2_cKO",
+                "RPCs_WT", "RPCs_cKO"
+                )
+
+
+DefaultAssay(merged) <- "ATAC"
+pdf("./output/1-13-26/Joint/ATAC_Downstream/CoveragePlots/3-26_cvp.pdf", width = 12, height = 8)
+for (i in seq_along(genes)) {
+  print(CoveragePlot(
+    object = merged,
+    region = genes[i],
+    features = genes[i],
+    ymax = "q95",
+    group.by = "JCT_condition",
+    idents = idents.sub,
+    heights = c(10,0,1,0,2,1,0,3),
+    show.bulk = F,
+    bigwig = bw,
+    extend.upstream = upstream[i],
+    extend.downstream = downstream[i],
+    expression.assay = "SCT"
+  )
+  )
+}
+dev.off()
+
+
+
+
+
 
 
 

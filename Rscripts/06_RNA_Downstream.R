@@ -10,10 +10,13 @@ library(qs)
 library(DESeq2)
 library(RColorBrewer)
 library(SeuratExtend)
+library(patchwork)
 set.seed(1234) 
 
 # Load Data
-merged <- qread("./data/RObjects/1-13_Bi-Modal.qs")
+# merged <- qread("./data/RObjects/1-13_Bi-Modal.qs")
+merged <- qread("./data/RObjects/2-25_AddChromatinModule.qs") 
+
 
 #### QC Metrics
 table(merged$sample_id)
@@ -431,14 +434,17 @@ ggplot(df_pie, aes(x = "", y = freq, fill = Phase)) +
 dev.off()
 
 # qsave(merged, file = "./data/RObjects/1-13_CellCycle.qs", preset = "fast")
-
+merged <- qread("./data/RObjects/1-13_CellCycle.qs")
 # Joint Psuedotime
 
 library(SeuratWrappers)
 library(monocle3)
 
 DefaultAssay(merged) <- "SCT"
-system("mkdir -p ./output/1-13-26/Joint/Psuedotime")
+system("mkdir -p ./output/1-13-26/Joint/RNA_Downstream/Psuedotime/WT")
+
+merged <- SplitObject(merged, split.by = "condition")
+merged <- merged[["WT"]]
 
 cds <- as.cell_data_set(merged)
 reducedDims(cds)$UMAP <- merged@reductions$joint.umap@cell.embeddings
@@ -447,7 +453,7 @@ colData(cds)$cell_type <- merged@meta.data[rownames(colData(cds)), "joint_cell_t
 cds <- cluster_cells(cds)
 cds <- learn_graph(cds) # two partitions but only 1 trajectory
 
-pdf("./output/1-13-26/Joint/RNA_Downstream/Psuedotime/monocle_learn_graph.pdf", width = 8, height = 8)
+pdf("./output/1-13-26/Joint/RNA_Downstream/Psuedotime/WT/monocle_learn_graph.pdf", width = 8, height = 8)
 plot_cells(cds, color_cells_by = "joint_cell_type", group_label_size = 4)
 dev.off()
 
@@ -455,17 +461,17 @@ dev.off()
 cds <- order_cells(cds)
 
 
-pdf("./output/1-13-26/Joint/RNA_Downstream/Psuedotime/monocle_psuedotime_cmz.pdf", width = 8, height = 8)
+pdf("./output/1-13-26/Joint/RNA_Downstream/Psuedotime/WT/monocle_psuedotime_cmz.pdf", width = 8, height = 8)
 plot_cells(cds, color_cells_by = "pseudotime", label_branch_points = T, label_leaves = F,
            graph_label_size = 3.5, trajectory_graph_segment_size = 1,  cell_size = .5)
 dev.off()
 
-pdf("./output/1-13-26/Joint/RNA_Downstream/Psuedotime/monocle_psuedotime_leaves.pdf", width = 8, height = 8)
+pdf("./output/1-13-26/Joint/RNA_Downstream/Psuedotime/WT/monocle_psuedotime_leaves.pdf", width = 8, height = 8)
 plot_cells(cds, color_cells_by = "pseudotime", label_branch_points = T, label_leaves = T,
            graph_label_size = 3.5, trajectory_graph_segment_size = 1.0, cell_size = .5)
 dev.off()
 
-pdf("./output/1-13-26/Joint/RNA_Downstream/Psuedotime/monocle_psuedotime_t.pdf", width = 8, height = 8)
+pdf("./output/1-13-26/Joint/RNA_Downstream/Psuedotime/WT/monocle_psuedotime_t.pdf", width = 8, height = 8)
 plot_cells(cds, color_cells_by = "pseudotime", label_branch_points = F, label_leaves = F,
            graph_label_size = 3.5, trajectory_graph_segment_size = 1.0, cell_size = .5)
 dev.off()
@@ -511,23 +517,6 @@ dev.off()
 # Slingshot 
 library(slingshot)
 
-pal <- scales::hue_pal()(8)
-dimred <- merged@reductions$joint.umap@cell.embeddings
-clustering <- merged$joint_cell_type
-counts <- as.matrix(merged@assays$SCT@counts[merged@assays$SCT@var.features, ])
-
-
-ss <- slingshot(data = dimred, clusterLabels = clustering)
-ss.ds <- SlingshotDataSet(ss) 
-plot(SlingshotDataSet(ss) )
-
-plot(dimred, col = pal[clustering], asp = 1, pch = 16)
-lines(ss.ds, lwd=2, type = 'lines', col = 'black')
-
-lin2 <- getLineages(ss, clustering, start.clus= "RPCs")
-plot(dimred, col = pal[clustering], asp = 1, pch = 16)
-
-lines(SlingshotDataSet(lin2), lwd=2, type = 'lines', col = 'black', show.constraints = TRUE)
 
 
 ## SE Slingshot
@@ -560,6 +549,7 @@ ss <- merged@misc[["slingshot"]][["JOINT.UMAP"]][["SlingshotDataSet"]]
 
 pal <- scales::hue_pal()(8)
 cl <- merged$joint_cell_type
+cond <- merged$condition
 # dimred <- merged@reductions$joint.umap@cell.embeddings
 
 pdf("./output/1-13-26/Joint/RNA_Downstream/Slingshot/lineages.pdf")
@@ -574,18 +564,101 @@ plot(ss@reducedDim, col = pal[cl], asp = .8, pch = 16, cex = .5)
 lines(ss, lwd=3, type = 'curves', col = 'black')
 dev.off()
 
+pal <- scales::hue_pal()(2)
+cond <- merged$condition
+
+plot(ss@reducedDim, col = pal[cond], asp = .8, pch = 16, cex = .5)
+lines(ss, lwd=3, type = 'curves', col = 'black')
+
+ls()
 
 
+## By condition
+merged <- RunSlingshot(merged, group.by = "condition", reducedDim = "JOINT.UMAP", assay = "SCT", start.clus = "RPCs")
+ss.cond <- merged@misc[["slingshot"]][["JOINT.UMAP"]][["SlingshotDataSet"]]
+sling.cond <- merged@misc$slingshot$JOINT.UMAP$SlingPseudotime
+
+merged@meta.data[,colnames(sling.cond)] <- as.data.frame(sling.cond)
+
+pdf("./output/1-13-26/Joint/RNA_Downstream/Slingshot/Trajectories.pdf", width = 12, height = 10)
+DimPlot2(merged, reduction = "joint.umap",features = colnames(sling.cond), cols = "C", theme = NoAxes())
+dev.off()
+
+plot(ss.cond@reducedDim, col = pal[cond], asp = .8, pch = 16, cex = .5)
+lines(ss.cond, lwd=3, type = 'curves', col = 'black')
 
 
+Idents(merged) <- merged$joint_cell_type
 
+genes <- c("Vax1", "Aldh1a3", "Nr2f2", "Tbx5", "Unc5b")
 
+pdf("./output/1-13-26/Joint/RNA_Downstream/3-26_UMAP_genes.pdf", width = 16, height = 8)
+for (g in genes) {
+  fp <- FeaturePlot(merged, 
+                    features = g,
+                    reduction = "joint.umap"
+  )
+  vp <- VlnPlot(merged, 
+                features = g
+  )
+  print(fp | vp)
+}
+dev.off()
 
+genes <- c("Msx1", "Cdon", "Zic1", "Lef1")
+DefaultAssay(merged) <- "SCT"
 
+pdf("./output/1-13-26/Joint/RNA_Downstream/4-2_CMZ_FP.pdf", width = 16, height = 8)
+for (g in genes) {
+  print(
+    FeaturePlot(merged, 
+                features = g,
+                reduction = "joint.umap", 
+                split.by = "condition", 
+                label = T, repel = T
+                )
+  )
+}
+dev.off()
 
+genes <- c("Mecom", "Myb", "Rhoj", "Neurog2")
 
+DefaultAssay(merged) <- "SCT"
 
+plots <- list()
+for (g in genes) {
+  plots[[g]] <- FeaturePlot(merged, 
+                           reduction = "joint.umap",
+                           features = g, 
+                           split.by = "condition", 
+                           ncol = 2
+  ) + theme(legend.position = c(0.92, 0.1)) &
+    theme(axis.title.y.right = element_text(size = 20)) # gene name on right
+  
+}
+            
+ # title = element_text(size = 10),             
+p1 <- plots[["Mecom"]] & theme(
+  title = element_text(size = 25),
+  axis.title = element_text(size = 15)
+)
+p2 <- plots[["Rhoj"]] & theme(
+  title = element_text(size = 0),
+  axis.title = element_text(size = 15)
+)
+c1 <- (p1 / p2)
 
+p1 <- plots[["Myb"]] & theme(
+  title = element_text(size = 25),
+  axis.title = element_text(size = 15)
+)
+p2 <- plots[["Neurog2"]] & theme(
+  title = element_text(size = 0),
+  axis.title = element_text(size = 15)
+)
 
+c2 <- (p1 / p2)
 
-
+pdf("./output/1-13-26/Joint/Fig1_FP.pdf", width = 32, height = 16)
+print(c1 | c2)
+dev.off()
